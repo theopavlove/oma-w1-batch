@@ -1,5 +1,8 @@
 import OMAReductions.R_Erdos647_erdos_647_R2
 
+abbrev q0 : ℕ := 104054825451720540774514011854235284084412922252419435018388014998531623705978740328700740363560294895429926101760000
+abbrev q1 : ℕ := 14363668061544775680
+
 /-!
 # A sharp divisor bound for the second reduction of Erdős problem 647
 
@@ -67,15 +70,15 @@ private theorem extendProduct {s t : Finset ℕ} (hst : s ⊆ t) {e : ℕ → �
     (∏ p ∈ t, g p (e p)) = ∏ p ∈ s, g p (e p) :=
   (Finset.prod_subset hst (fun p hp hps => by rw [he p hp hps, hg])).symm
 
-private theorem peakDivisors : (∏ p ∈ smallPrimes, (peak p + 1)) = 14363668061544775680 := by
+private theorem peakDivisors : (∏ p ∈ smallPrimes, (peak p + 1)) = q1 := by
   decide +kernel
 
-private theorem peakNumber : (∏ p ∈ smallPrimes, p ^ peak p) = 104054825451720540774514011854235284084412922252419435018388014998531623705978740328700740363560294895429926101760000 := by
+private theorem peakNumber : (∏ p ∈ smallPrimes, p ^ peak p) = q0 := by
   decide +kernel
 
 /-- The optimal bound for the eighth power of the divisor count, with denominators cleared. -/
 theorem sharpBound (m : ℕ) :
-    (σ 0 m) ^ 8 * 104054825451720540774514011854235284084412922252419435018388014998531623705978740328700740363560294895429926101760000 ≤ 14363668061544775680 ^ 8 * m := by
+    (σ 0 m) ^ 8 * q0 ≤ q1 ^ 8 * m := by
   rcases eq_or_ne m 0 with rfl | hm
   · simp
   let s := m.primeFactors ∪ smallPrimes
@@ -103,7 +106,7 @@ end OMA.Erdos647DivisorBound8
 
 theorem OMA.solution : OMA.R_Erdos647_erdos_647_R2.H1 := by
   intro m
-  have hc : 14363668061544775680 ^ 8 ≤ 45197 ^ 8 * 104054825451720540774514011854235284084412922252419435018388014998531623705978740328700740363560294895429926101760000 := by decide
-  apply le_of_mul_le_mul_right _ (by decide : 0 < (104054825451720540774514011854235284084412922252419435018388014998531623705978740328700740363560294895429926101760000 : ℕ))
+  have hc : q1 ^ 8 ≤ 45197 ^ 8 * q0 := by decide
+  apply le_of_mul_le_mul_right _ (by decide : 0 < (q0 : ℕ))
   exact (OMA.Erdos647DivisorBound8.sharpBound m).trans
     (by simpa only [mul_right_comm] using Nat.mul_le_mul_right m hc)
