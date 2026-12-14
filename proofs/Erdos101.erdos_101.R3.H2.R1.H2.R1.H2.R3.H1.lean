@@ -12,10 +12,7 @@ namespace Scratch101AnchorPencil
 open EuclideanGeometry Finset
 open scoped Classical
 
-theorem h1_anchor_pencil :
-    ∀ (T B : Finset ℝ²) (L4 : Finset (AffineSubspace ℝ ℝ²)),
-      (∀ L ∈ L4, L ∈ linesWithPointsFor 4 (T : Set ℝ²)) →
-      (L4.filter (fun L => ∃ b ∈ B, b ∈ L)).card ≤ B.card * T.card := by
+theorem h1_anchor_pencil : OMA.R_Erdos101_erdos_101_R3_H2_R1_H2_R1_H2_R3.H1 := by
   intro T B L4 hL4
   let candidates := (B ×ˢ T).image (fun e => line[ℝ, e.1, e.2])
   have incl : L4.filter (fun L => ∃ a ∈ B, a ∈ L) ⊆ candidates := by
