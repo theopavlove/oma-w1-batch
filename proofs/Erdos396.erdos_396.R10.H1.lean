@@ -3,13 +3,7 @@ import Mathlib
 
 namespace OMAA6deR10H1
 
-theorem main : ∀ k n : ℕ, k < n →
-    (Nat.descFactorial n (k + 1) ∣ Nat.centralBinom n →
-      ∀ p : ℕ, p.Prime → 3 ≤ p → 2 * n < 3 * p → ¬ p ∣ Nat.descFactorial n (k + 1)) ∧
-    ((∀ p : ℕ, p.Prime → p = 2 ∨ 3 * p ≤ 2 * n →
-        (Nat.descFactorial n (k + 1)).factorization p ≤ (Nat.centralBinom n).factorization p) →
-      (∀ p : ℕ, p.Prime → 3 ≤ p → 2 * n < 3 * p → ¬ p ∣ Nat.descFactorial n (k + 1)) →
-      Nat.descFactorial n (k + 1) ∣ Nat.centralBinom n) := by
+theorem main : OMA.R_Erdos396_erdos_396_R10.H1 := by
   intro k n hkn
   have hd0 : Nat.descFactorial n (k + 1) ≠ 0 := by
     rw [Ne, Nat.descFactorial_eq_zero_iff_lt]; omega
