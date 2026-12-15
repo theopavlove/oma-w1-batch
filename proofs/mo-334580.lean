@@ -3,11 +3,14 @@ import Mathlib
 
 open OMA.S_mo_334580
 
-private def f1Normal : Fin 4 → Fin 2 → ℤ :=
+@[local simp] private def f1Normal : Fin 4 → Fin 2 → ℤ :=
   ![![0, 1], ![1, 0], ![-1, -1], ![1, 1]]
 
-private def f1Rhs : Fin 4 → ℝ :=
+@[local simp] private def f1Rhs : Fin 4 → ℝ :=
   ![0, 0, -2, 1]
+
+@[local simp] private lemma sum2 {M : Type*} [AddCommMonoid M] (f : Fin 2 → M) :
+    ∑ i, f i = f 0 + f 1 := Fin.sum_univ_two f
 
 private def f1Polytope : Set (Fin 2 → ℝ) :=
   halfSpacePolytope f1Normal f1Rhs
@@ -20,10 +23,10 @@ private lemma mem_f1Polytope (x : Fin 2 → ℝ) :
     have h1 := hx 1
     have h2 := hx 2
     have h3 := hx 3
-    simp [Fin.sum_univ_two, f1Normal, f1Rhs] at h0 h1 h2 h3
+    simp at h0 h1 h2 h3
     exact ⟨h0, h1, by linarith, h3⟩
   · intro ⟨h0, h1, h2, h3⟩ i
-    fin_cases i <;> simp [Fin.sum_univ_two, f1Normal, f1Rhs] <;> linarith
+    fin_cases i <;> simp <;> linarith
 
 private lemma f1Compact : IsCompact f1Polytope := by
   have hclosed : IsClosed f1Polytope := by
@@ -44,7 +47,7 @@ private lemma f1NonemptyInterior :
     ∃ x : Fin 2 → ℝ, ∀ i : Fin 4, f1Rhs i < ∑ j : Fin 2, (f1Normal i j : ℝ) * x j := by
   refine ⟨![(3 : ℝ) / 4, 3 / 4], fun i => ?_⟩
   fin_cases i <;>
-    simp [Fin.sum_univ_two, f1Normal, f1Rhs] <;>
+    simp <;>
     norm_num
 
 private lemma f1Irredundant :
@@ -54,32 +57,32 @@ private lemma f1Irredundant :
   intro i
   fin_cases i
   · refine ⟨![(3 : ℝ) / 2, 0], ?_, fun k hk => ?_⟩
-    · simp [Fin.sum_univ_two, f1Normal, f1Rhs]
+    · simp
     · fin_cases k
       · exact absurd rfl hk
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]; norm_num
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]; norm_num
+      · simp
+      · simp; norm_num
+      · simp; norm_num
   · refine ⟨![0, (3 : ℝ) / 2], ?_, fun k hk => ?_⟩
-    · simp [Fin.sum_univ_two, f1Normal, f1Rhs]
+    · simp
     · fin_cases k
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]
+      · simp
       · exact absurd rfl hk
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]; norm_num
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]; norm_num
+      · simp; norm_num
+      · simp; norm_num
   · refine ⟨![(1 : ℝ), 1], ?_, fun k hk => ?_⟩
-    · simp [Fin.sum_univ_two, f1Normal, f1Rhs]; norm_num
+    · simp; norm_num
     · fin_cases k
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]
+      · simp
+      · simp
       · exact absurd rfl hk
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]
+      · simp
   · refine ⟨![(1 : ℝ) / 2, 1 / 2], ?_, fun k hk => ?_⟩
-    · simp [Fin.sum_univ_two, f1Normal, f1Rhs]; norm_num
+    · simp; norm_num
     · fin_cases k
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]
-      · simp [Fin.sum_univ_two, f1Normal, f1Rhs]; norm_num
+      · simp
+      · simp
+      · simp; norm_num
       · exact absurd rfl hk
 
 private lemma f1Extreme_cases {p : Fin 2 → ℝ} (hp : p ∈ f1Polytope.extremePoints ℝ) :
@@ -187,17 +190,17 @@ private lemma f1DelzantCond :
   intro p hp
   rcases f1Extreme_cases hp with rfl | rfl | rfl | rfl
   · refine ⟨⟨![0, 3], by decide⟩, fun i => ?_, ?_⟩
-    · fin_cases i <;> simp [Fin.sum_univ_two, f1Normal, f1Rhs]
-    · simp [Matrix.det_fin_two, f1Normal]
+    · fin_cases i <;> simp
+    · simp [Matrix.det_fin_two]
   · refine ⟨⟨![0, 2], by decide⟩, fun i => ?_, ?_⟩
-    · fin_cases i <;> simp [Fin.sum_univ_two, f1Normal, f1Rhs]
-    · simp [Matrix.det_fin_two, f1Normal]
+    · fin_cases i <;> simp
+    · simp [Matrix.det_fin_two]
   · refine ⟨⟨![1, 2], by decide⟩, fun i => ?_, ?_⟩
-    · fin_cases i <;> simp [Fin.sum_univ_two, f1Normal, f1Rhs]
-    · simp [Matrix.det_fin_two, f1Normal]
+    · fin_cases i <;> simp
+    · simp [Matrix.det_fin_two]
   · refine ⟨⟨![1, 3], by decide⟩, fun i => ?_, ?_⟩
-    · fin_cases i <;> simp [Fin.sum_univ_two, f1Normal, f1Rhs]
-    · simp [Matrix.det_fin_two, f1Normal]
+    · fin_cases i <;> simp
+    · simp [Matrix.det_fin_two]
 
 private def f1Delzant : DelzantPolytope 2 4 where
   dim_pos := by norm_num
