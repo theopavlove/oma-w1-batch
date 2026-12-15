@@ -477,2775 +477,1405 @@ def s3 := g3 :: s4
 def s2 := g2 :: s3
 def s1 := g1 :: s2
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def uq : PLift (certified g1 3 [2] r1) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def uO : PLift (certified g2 5 [3,2] r2) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def uW : PLift (certified g3 7 [5,3,2] r3) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def uY : PLift (certified g4 11 [7,5,3,2] r4) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def uZ : PLift (certified g5 13 [11,7,5,3,2] r5) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def u6 : PLift (certified g6 17 [13,11,7,5,3,2] r6) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def u7 : PLift (certified g7 19 [17,13,11,7,5,3,2] r7) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def u9 : PLift (certified g8 23 [19,17,13,11,7,5,3,2] r8) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def vh : PLift (certified g9 29 [23,19,17,13,11,7,5,3,2] r9) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lK : PLift (certified g10 31 [29,23,19,17,13,11,7,5,3,2] r10) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lN : PLift (certified g11 37 [31,29,23,19,17,13,11,7,5,3,2] r11) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lO : PLift (certified g12 41 [37,31,29,23,19,17,13,11,7,5,3,2] r12) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lP : PLift (certified g13 43 [41,37,31,29,23,19,17,13,11,7,5,3,2] r13) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lQ : PLift (certified g14 47 [43,41,37,31,29,23,19,17,13,11,7,5,3,2] r14) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lT : PLift (certified g15 53 [47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r15) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lU : PLift (certified g16 59 [53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r16) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lV : PLift (certified g17 61 [59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r17) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lW : PLift (certified g18 67 [61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r18) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lX : PLift (certified g19 71 [67,61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r19) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lY : PLift (certified g20 73 [71,67,61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r20) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def lZ : PLift (certified g21 79 [73,71,67,61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r21) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def l6 : PLift (certified g22 113 [79,73,71,67,61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r22) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def l7 : PLift (certified g23 491 [113,79,73,71,67,61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r23) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def l8 : PLift (certified g24 83 [491,113,79,73,71,67,61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r24) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def l9 : PLift (certified g25 89 [83,491,113,79,73,71,67,61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r25) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def mo : PLift (certified g26 97 [89,83,491,113,79,73,71,67,61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r26) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def mC : PLift (certified g27 101 [97,89,83,491,113,79,73,71,67,61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r27) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def mD : PLift (certified g28 103 [101,97,89,83,491,113,79,73,71,67,61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r28) := ⟨by decide +kernel⟩
 set_option maxRecDepth 18000 in
-set_option maxHeartbeats 0 in
 def mJ : PLift (certified g29 107 [103,101,97,89,83,491,113,79,73,71,67,61,59,53,47,43,41,37,31,29,23,19,17,13,11,7,5,3,2] r29) := ⟨by decide +kernel⟩
 theorem jL : valid [2] s1 :=
   ⟨3, r1, uq.down, 5, r2, uO.down, 7, r3, uW.down, 11, r4, uY.down, 13, r5, uZ.down, 17, r6, u6.down, 19, r7, u7.down, 23, r8, u9.down, 29, r9, vh.down, 31, r10, lK.down, 37, r11, lN.down, 41, r12, lO.down, 43, r13, lP.down, 47, r14, lQ.down, 53, r15, lT.down, 59, r16, lU.down, 61, r17, lV.down, 67, r18, lW.down, 71, r19, lX.down, 73, r20, lY.down, 79, r21, lZ.down, 113, r22, l6.down, 491, r23, l7.down, 83, r24, l8.down, 89, r25, l9.down, 97, r26, mo.down, 101, r27, mC.down, 103, r28, mD.down, 107, r29, mJ.down, trivial⟩
-set_option maxHeartbeats 0 in
 def adS : PLift (run s4 512) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vk : PLift (run s5 4104) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def mK : PLift (run s6 32840) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def kT : PLift (run s7 262728) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def j5 : PLift (run s8 2101832) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def j6 : PLift (run s8 2101834) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def j7 : PLift (run s8 2101836) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def kV : PLift (run s7 262729) := ⟨branch g7 s8 262729 [0,2,4] (by decide +kernel) ⟨j5.down, j6.down, j7.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def kW : PLift (run s7 262730) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def kZ : PLift (run s7 262731) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def k5 : PLift (run s7 262734) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def mL : PLift (run s6 32841) := ⟨branch g6 s7 32841 [0,1,2,3,6] (by decide +kernel) ⟨kT.down, kV.down, kW.down, kZ.down, k5.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def mO : PLift (run s6 32842) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def m4 : PLift (run s6 32844) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def m5 : PLift (run s6 32845) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vq : PLift (run s5 4105) := ⟨branch g5 s6 4105 [0,1,2,4,5] (by decide +kernel) ⟨mK.down, mL.down, mO.down, m4.down, m5.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def m6 : PLift (run s6 32849) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def m7 : PLift (run s6 32850) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def m8 : PLift (run s6 32852) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def m9 : PLift (run s6 32853) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vE : PLift (run s5 4106) := ⟨branch g5 s6 4106 [1,2,4,5] (by decide +kernel) ⟨m6.down, m7.down, m8.down, m9.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def vF : PLift (run s5 4108) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def adT : PLift (run s4 513) := ⟨branch g4 s5 513 [0,1,2,4] (by decide +kernel) ⟨vk.down, vq.down, vE.down, vF.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def adU : PLift (run s4 515) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vG : PLift (run s5 4129) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vH : PLift (run s5 4130) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vI : PLift (run s5 4132) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vN : PLift (run s5 4134) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def adV : PLift (run s4 516) := ⟨branch g4 s5 516 [1,2,4,6] (by decide +kernel) ⟨vG.down, vH.down, vI.down, vN.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b64 : PLift (run s3 64) := ⟨branch g3 s4 64 [0,1,3,4] (by decide +kernel) ⟨adS.down, adT.down, adU.down, adV.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def nC : PLift (run s6 33352) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def k6 : PLift (run s7 266824) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def j8 : PLift (run s8 2134600) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def jS : PLift (run s9 17076808) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def jT : PLift (run s9 17076809) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def jU : PLift (run s9 17076810) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def jV : PLift (run s9 17076813) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def j9 : PLift (run s8 2134601) := ⟨branch g8 s9 2134601 [0,1,2,5] (by decide +kernel) ⟨jS.down, jT.down, jU.down, jV.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ko : PLift (run s8 2134602) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def kB : PLift (run s8 2134603) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def kC : PLift (run s8 2134604) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def k7 : PLift (run s7 266825) := ⟨branch g7 s8 266825 [0,1,2,3,4] (by decide +kernel) ⟨j8.down, j9.down, ko.down, kB.down, kC.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def k8 : PLift (run s7 266826) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def k9 : PLift (run s7 266827) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def lA : PLift (run s7 266828) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def lB : PLift (run s7 266830) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nD : PLift (run s6 33353) := ⟨branch g6 s7 33353 [0,1,2,3,4,6] (by decide +kernel) ⟨k6.down, k7.down, k8.down, k9.down, lA.down, lB.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def nF : PLift (run s6 33354) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nI : PLift (run s6 33356) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nJ : PLift (run s6 33357) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vO : PLift (run s5 4169) := ⟨branch g5 s6 4169 [0,1,2,4,5] (by decide +kernel) ⟨nC.down, nD.down, nF.down, nI.down, nJ.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def nL : PLift (run s6 33361) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nO : PLift (run s6 33362) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nP : PLift (run s6 33364) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vP : PLift (run s5 4170) := ⟨branch g5 s6 4170 [1,2,4] (by decide +kernel) ⟨nL.down, nO.down, nP.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def vQ : PLift (run s5 4172) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vT : PLift (run s5 4174) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def adW : PLift (run s4 521) := ⟨branch g4 s5 521 [1,2,4,6] (by decide +kernel) ⟨vO.down, vP.down, vQ.down, vT.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def vV : PLift (run s5 4176) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nQ : PLift (run s6 33416) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nS : PLift (run s6 33417) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nT : PLift (run s6 33419) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nU : PLift (run s6 33421) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vW : PLift (run s5 4177) := ⟨branch g5 s6 4177 [0,1,3,5] (by decide +kernel) ⟨nQ.down, nS.down, nT.down, nU.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def vX : PLift (run s5 4178) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vY : PLift (run s5 4181) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def vZ : PLift (run s5 4182) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def adX : PLift (run s4 522) := ⟨branch g4 s5 522 [0,1,2,5,6] (by decide +kernel) ⟨vV.down, vW.down, vX.down, vY.down, vZ.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def v7 : PLift (run s5 4185) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def v8 : PLift (run s5 4186) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def v9 : PLift (run s5 4188) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wc : PLift (run s5 4189) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def adY : PLift (run s4 523) := ⟨branch g4 s5 523 [1,2,4,5] (by decide +kernel) ⟨v7.down, v8.down, v9.down, wc.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def wA : PLift (run s5 4192) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nV : PLift (run s6 33545) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nW : PLift (run s6 33546) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nY : PLift (run s6 33547) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def nZ : PLift (run s6 33548) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def n7 : PLift (run s6 33549) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wB : PLift (run s5 4193) := ⟨branch g5 s6 4193 [1,2,3,4,5] (by decide +kernel) ⟨nV.down, nW.down, nY.down, nZ.down, n7.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def wC : PLift (run s5 4196) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wD : PLift (run s5 4197) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def adZ : PLift (run s4 524) := ⟨branch g4 s5 524 [0,1,4,5] (by decide +kernel) ⟨wA.down, wB.down, wC.down, wD.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ad0 : PLift (run s4 526) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b65 : PLift (run s3 65) := ⟨branch g3 s4 65 [1,2,3,4,6] (by decide +kernel) ⟨adW.down, adX.down, adY.down, adZ.down, ad0.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ad1 : PLift (run s4 528) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wI : PLift (run s5 4232) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wJ : PLift (run s5 4233) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def n8 : PLift (run s6 33873) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def n9 : PLift (run s6 33874) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oq : PLift (run s6 33876) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ow : PLift (run s6 33877) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wL : PLift (run s5 4234) := ⟨branch g5 s6 4234 [1,2,4,5] (by decide +kernel) ⟨n8.down, n9.down, oq.down, ow.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def oz : PLift (run s6 33896) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oA : PLift (run s6 33897) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oB : PLift (run s6 33898) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oC : PLift (run s6 33900) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oD : PLift (run s6 33901) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wM : PLift (run s5 4237) := ⟨branch g5 s6 4237 [0,1,2,4,5] (by decide +kernel) ⟨oz.down, oA.down, oB.down, oC.down, oD.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def wN : PLift (run s5 4238) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ad2 : PLift (run s4 529) := ⟨branch g4 s5 529 [0,1,2,5,6] (by decide +kernel) ⟨wI.down, wJ.down, wL.down, wM.down, wN.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def wO : PLift (run s5 4240) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wP : PLift (run s5 4241) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wQ : PLift (run s5 4242) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wR : PLift (run s5 4244) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wS : PLift (run s5 4245) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wT : PLift (run s5 4246) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ad3 : PLift (run s4 530) := ⟨branch g4 s5 530 [0,1,2,4,5,6] (by decide +kernel) ⟨wO.down, wP.down, wQ.down, wR.down, wS.down, wT.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ad4 : PLift (run s4 531) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wW : PLift (run s5 4256) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wX : PLift (run s5 4258) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wY : PLift (run s5 4260) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def wZ : PLift (run s5 4262) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ad5 : PLift (run s4 532) := ⟨branch g4 s5 532 [0,2,4,6] (by decide +kernel) ⟨wW.down, wX.down, wY.down, wZ.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def w5 : PLift (run s5 4272) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def w6 : PLift (run s5 4273) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def w7 : PLift (run s5 4274) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def w8 : PLift (run s5 4276) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def w9 : PLift (run s5 4277) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ad6 : PLift (run s4 534) := ⟨branch g4 s5 534 [0,1,2,4,5] (by decide +kernel) ⟨w5.down, w6.down, w7.down, w8.down, w9.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b66 : PLift (run s3 66) := ⟨branch g3 s4 66 [0,1,2,3,4,6] (by decide +kernel) ⟨ad1.down, ad2.down, ad3.down, ad4.down, ad5.down, ad6.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def xB : PLift (run s5 4353) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def xG : PLift (run s5 4354) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def xO : PLift (run s5 4356) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def xP : PLift (run s5 4357) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ad7 : PLift (run s4 544) := ⟨branch g4 s5 544 [1,2,4,5] (by decide +kernel) ⟨xB.down, xG.down, xO.down, xP.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def xQ : PLift (run s5 4361) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def xT : PLift (run s5 4364) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def xW : PLift (run s5 4365) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def xZ : PLift (run s5 4366) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ad8 : PLift (run s4 545) := ⟨branch g4 s5 545 [1,4,5,6] (by decide +kernel) ⟨xQ.down, xT.down, xW.down, xZ.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ad9 : PLift (run s4 546) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aea : PLift (run s4 547) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def yA : PLift (run s5 4385) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def yD : PLift (run s5 4386) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def yF : PLift (run s5 4388) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def yI : PLift (run s5 4389) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aec : PLift (run s4 548) := ⟨branch g4 s5 548 [1,2,4,5] (by decide +kernel) ⟨yA.down, yD.down, yF.down, yI.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aed : PLift (run s4 550) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b68 : PLift (run s3 68) := ⟨branch g3 s4 68 [0,1,2,3,4,6] (by decide +kernel) ⟨ad7.down, ad8.down, ad9.down, aea.down, aec.down, aed.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def yJ : PLift (run s5 4424) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def yP : PLift (run s5 4426) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def yQ : PLift (run s5 4428) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def yT : PLift (run s5 4430) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aee : PLift (run s4 553) := ⟨branch g4 s5 553 [0,2,4,6] (by decide +kernel) ⟨yJ.down, yP.down, yQ.down, yT.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def yW : PLift (run s5 4433) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def yZ : PLift (run s5 4434) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zj : PLift (run s5 4436) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zA : PLift (run s5 4437) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zC : PLift (run s5 4438) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aef : PLift (run s4 554) := ⟨branch g4 s5 554 [1,2,4,5,6] (by decide +kernel) ⟨yW.down, yZ.down, zj.down, zA.down, zC.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def zD : PLift (run s5 4444) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oF : PLift (run s6 35562) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oG : PLift (run s6 35563) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oH : PLift (run s6 35564) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oI : PLift (run s6 35565) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zE : PLift (run s5 4445) := ⟨branch g5 s6 4445 [2,3,4,5] (by decide +kernel) ⟨oF.down, oG.down, oH.down, oI.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aeg : PLift (run s4 555) := ⟨branch g4 s5 555 [4,5] (by decide +kernel) ⟨zD.down, zE.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def zF : PLift (run s5 4449) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zG : PLift (run s5 4452) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeh : PLift (run s4 556) := ⟨branch g4 s5 556 [1,4] (by decide +kernel) ⟨zF.down, zG.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def zH : PLift (run s5 4464) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zK : PLift (run s5 4465) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zL : PLift (run s5 4468) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zO : PLift (run s5 4469) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zP : PLift (run s5 4470) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aei : PLift (run s4 558) := ⟨branch g4 s5 558 [0,1,4,5,6] (by decide +kernel) ⟨zH.down, zK.down, zL.down, zO.down, zP.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b69 : PLift (run s3 69) := ⟨branch g3 s4 69 [1,2,3,4,6] (by decide +kernel) ⟨aee.down, aef.down, aeg.down, aeh.down, aei.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b8 : PLift (run s2 8) := ⟨branch g2 s3 8 [0,1,2,4,5] (by decide +kernel) ⟨b64.down, b65.down, b66.down, b68.down, b69.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def zQ : PLift (run s5 4609) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zR : PLift (run s5 4610) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zS : PLift (run s5 4612) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zU : PLift (run s5 4613) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zV : PLift (run s5 4614) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aej : PLift (run s4 576) := ⟨branch g4 s5 576 [1,2,4,5,6] (by decide +kernel) ⟨zQ.down, zR.down, zS.down, zU.down, zV.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def zW : PLift (run s5 4616) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zX : PLift (run s5 4617) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def zY : PLift (run s5 4618) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def z4 : PLift (run s5 4619) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oK : PLift (run s6 36960) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oL : PLift (run s6 36961) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oM : PLift (run s6 36963) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oN : PLift (run s6 36964) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oO : PLift (run s6 36965) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def z6 : PLift (run s5 4620) := ⟨branch g5 s6 4620 [0,1,3,4,5] (by decide +kernel) ⟨oK.down, oL.down, oM.down, oN.down, oO.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def z7 : PLift (run s5 4621) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def z8 : PLift (run s5 4622) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aek : PLift (run s4 577) := ⟨branch g4 s5 577 [0,1,2,3,4,5,6] (by decide +kernel) ⟨zW.down, zX.down, zY.down, z4.down, z6.down, z7.down, z8.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def oP : PLift (run s6 36992) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oQ : PLift (run s6 36993) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oR : PLift (run s6 36995) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oT : PLift (run s6 36996) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def z9 : PLift (run s5 4624) := ⟨branch g5 s6 4624 [0,1,3,4] (by decide +kernel) ⟨oP.down, oQ.down, oR.down, oT.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def oW : PLift (run s6 37000) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oX : PLift (run s6 37001) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oY : PLift (run s6 37003) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def oZ : PLift (run s6 37004) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def o7 : PLift (run s6 37005) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Aa : PLift (run s5 4625) := ⟨branch g5 s6 4625 [0,1,3,4,5] (by decide +kernel) ⟨oW.down, oX.down, oY.down, oZ.down, o7.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Ac : PLift (run s5 4626) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def o8 : PLift (run s6 37016) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def o9 : PLift (run s6 37017) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def pC : PLift (run s6 37020) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def pD : PLift (run s6 37021) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ao : PLift (run s5 4627) := ⟨branch g5 s6 4627 [0,1,4,5] (by decide +kernel) ⟨o8.down, o9.down, pC.down, pD.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def pH : PLift (run s6 37024) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def pI : PLift (run s6 37025) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def pJ : PLift (run s6 37027) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def pL : PLift (run s6 37028) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def pO : PLift (run s6 37029) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Aw : PLift (run s5 4628) := ⟨branch g5 s6 4628 [0,1,3,4,5] (by decide +kernel) ⟨pH.down, pI.down, pJ.down, pL.down, pO.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def AH : PLift (run s5 4630) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ael : PLift (run s4 578) := ⟨branch g4 s5 578 [0,1,2,3,4,6] (by decide +kernel) ⟨z9.down, Aa.down, Ac.down, Ao.down, Aw.down, AH.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def AO : PLift (run s5 4632) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def AY : PLift (run s5 4633) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def A8 : PLift (run s5 4634) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def A9 : PLift (run s5 4635) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Bc : PLift (run s5 4636) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Bd : PLift (run s5 4638) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aem : PLift (run s4 579) := ⟨branch g4 s5 579 [0,1,2,3,4,6] (by decide +kernel) ⟨AO.down, AY.down, A8.down, A9.down, Bc.down, Bd.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Bj : PLift (run s5 4648) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Bk : PLift (run s5 4649) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Bm : PLift (run s5 4650) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Bp : PLift (run s5 4651) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Bq : PLift (run s5 4652) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Br : PLift (run s5 4653) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Bv : PLift (run s5 4654) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aen : PLift (run s4 581) := ⟨branch g4 s5 581 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Bj.down, Bk.down, Bm.down, Bp.down, Bq.down, Br.down, Bv.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Bw : PLift (run s5 4656) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Bz : PLift (run s5 4657) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def BG : PLift (run s5 4658) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def BK : PLift (run s5 4659) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def BL : PLift (run s5 4661) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeo : PLift (run s4 582) := ⟨branch g4 s5 582 [0,1,2,3,5] (by decide +kernel) ⟨Bw.down, Bz.down, BG.down, BK.down, BL.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b72 : PLift (run s3 72) := ⟨branch g3 s4 72 [0,1,2,3,5,6] (by decide +kernel) ⟨aej.down, aek.down, ael.down, aem.down, aen.down, aeo.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def pQ : PLift (run s6 37376) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def pU : PLift (run s6 37377) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def pW : PLift (run s6 37378) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def pZ : PLift (run s6 37379) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def p7 : PLift (run s6 37380) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def p8 : PLift (run s6 37382) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def BT : PLift (run s5 4672) := ⟨branch g5 s6 4672 [0,1,2,3,4,6] (by decide +kernel) ⟨pQ.down, pU.down, pW.down, pZ.down, p7.down, p8.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def p9 : PLift (run s6 37384) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qd : PLift (run s6 37385) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qg : PLift (run s6 37386) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qo : PLift (run s6 37387) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qu : PLift (run s6 37388) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qv : PLift (run s6 37389) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qw : PLift (run s6 37390) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def BU : PLift (run s5 4673) := ⟨branch g5 s6 4673 [0,1,2,3,4,5,6] (by decide +kernel) ⟨p9.down, qd.down, qg.down, qo.down, qu.down, qv.down, qw.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def BW : PLift (run s5 4674) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def BZ : PLift (run s5 4675) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def B8 : PLift (run s5 4676) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def B9 : PLift (run s5 4677) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aep : PLift (run s4 584) := ⟨branch g4 s5 584 [0,1,2,3,4,5] (by decide +kernel) ⟨BT.down, BU.down, BW.down, BZ.down, B8.down, B9.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def qz : PLift (run s6 37440) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qA : PLift (run s6 37441) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qB : PLift (run s6 37442) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qC : PLift (run s6 37443) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qE : PLift (run s6 37444) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qG : PLift (run s6 37445) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qH : PLift (run s6 37446) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Cc : PLift (run s5 4680) := ⟨branch g5 s6 4680 [0,1,2,3,4,5,6] (by decide +kernel) ⟨qz.down, qA.down, qB.down, qC.down, qE.down, qG.down, qH.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Ci : PLift (run s5 4681) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Cj : PLift (run s5 4682) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Cu : PLift (run s5 4683) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Cv : PLift (run s5 4684) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Cw : PLift (run s5 4686) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aer : PLift (run s4 585) := ⟨branch g4 s5 585 [0,1,2,3,4,6] (by decide +kernel) ⟨Cc.down, Ci.down, Cj.down, Cu.down, Cv.down, Cw.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Cz : PLift (run s5 4688) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def CJ : PLift (run s5 4689) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def CQ : PLift (run s5 4690) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def CX : PLift (run s5 4691) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def CY : PLift (run s5 4692) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def CZ : PLift (run s5 4693) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def C4 : PLift (run s5 4694) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aes : PLift (run s4 586) := ⟨branch g4 s5 586 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Cz.down, CJ.down, CQ.down, CX.down, CY.down, CZ.down, C4.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def C7 : PLift (run s5 4696) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def C8 : PLift (run s5 4697) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def C9 : PLift (run s5 4698) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Da : PLift (run s5 4699) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Db : PLift (run s5 4700) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Dd : PLift (run s5 4702) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeu : PLift (run s4 587) := ⟨branch g4 s5 587 [0,1,2,3,4,6] (by decide +kernel) ⟨C7.down, C8.down, C9.down, Da.down, Db.down, Dd.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Dh : PLift (run s5 4704) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Dj : PLift (run s5 4705) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Dk : PLift (run s5 4706) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Dm : PLift (run s5 4707) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Dp : PLift (run s5 4708) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Dq : PLift (run s5 4709) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aev : PLift (run s4 588) := ⟨branch g4 s5 588 [0,1,2,3,4,5] (by decide +kernel) ⟨Dh.down, Dj.down, Dk.down, Dm.down, Dp.down, Dq.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Dr : PLift (run s5 4712) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ds : PLift (run s5 4713) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Dt : PLift (run s5 4714) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Dv : PLift (run s5 4716) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Dx : PLift (run s5 4717) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Dz : PLift (run s5 4718) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aew : PLift (run s4 589) := ⟨branch g4 s5 589 [0,1,2,4,5,6] (by decide +kernel) ⟨Dr.down, Ds.down, Dt.down, Dv.down, Dx.down, Dz.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aex : PLift (run s4 590) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b73 : PLift (run s3 73) := ⟨branch g3 s4 73 [0,1,2,3,4,5,6] (by decide +kernel) ⟨aep.down, aer.down, aes.down, aeu.down, aev.down, aew.down, aex.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def DA : PLift (run s5 4737) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def DB : PLift (run s5 4738) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def DG : PLift (run s5 4739) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def DH : PLift (run s5 4740) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def DJ : PLift (run s5 4742) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aey : PLift (run s4 592) := ⟨branch g4 s5 592 [1,2,3,4,6] (by decide +kernel) ⟨DA.down, DB.down, DG.down, DH.down, DJ.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def DK : PLift (run s5 4744) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def DM : PLift (run s5 4745) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def DN : PLift (run s5 4746) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def DQ : PLift (run s5 4747) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def DU : PLift (run s5 4748) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def DX : PLift (run s5 4750) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aez : PLift (run s4 593) := ⟨branch g4 s5 593 [0,1,2,3,4,6] (by decide +kernel) ⟨DK.down, DM.down, DN.down, DQ.down, DU.down, DX.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aeA : PLift (run s4 594) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeB : PLift (run s4 595) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeC : PLift (run s4 596) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeD : PLift (run s4 597) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeE : PLift (run s4 598) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b74 : PLift (run s3 74) := ⟨branch g3 s4 74 [0,1,2,3,4,5,6] (by decide +kernel) ⟨aey.down, aez.down, aeA.down, aeB.down, aeC.down, aeD.down, aeE.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def DY : PLift (run s5 4809) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def DZ : PLift (run s5 4810) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def D4 : PLift (run s5 4812) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def D6 : PLift (run s5 4813) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def D7 : PLift (run s5 4814) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeF : PLift (run s4 601) := ⟨branch g4 s5 601 [1,2,4,5,6] (by decide +kernel) ⟨DY.down, DZ.down, D4.down, D6.down, D7.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def D8 : PLift (run s5 4817) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def D9 : PLift (run s5 4818) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Eb : PLift (run s5 4819) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ec : PLift (run s5 4820) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ee : PLift (run s5 4821) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Eh : PLift (run s5 4822) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeG : PLift (run s4 602) := ⟨branch g4 s5 602 [1,2,3,4,5,6] (by decide +kernel) ⟨D8.down, D9.down, Eb.down, Ec.down, Ee.down, Eh.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aeH : PLift (run s4 603) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeI : PLift (run s4 604) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeJ : PLift (run s4 605) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeK : PLift (run s4 606) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b75 : PLift (run s3 75) := ⟨branch g3 s4 75 [1,2,3,4,5,6] (by decide +kernel) ⟨aeF.down, aeG.down, aeH.down, aeI.down, aeJ.down, aeK.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Ej : PLift (run s5 4872) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ek : PLift (run s5 4873) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def En : PLift (run s5 4874) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Eo : PLift (run s5 4875) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ep : PLift (run s5 4876) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Er : PLift (run s5 4877) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Et : PLift (run s5 4878) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeL : PLift (run s4 609) := ⟨branch g4 s5 609 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Ej.down, Ek.down, En.down, Eo.down, Ep.down, Er.down, Et.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Ew : PLift (run s5 4880) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ez : PLift (run s5 4881) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ED : PLift (run s5 4882) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def EH : PLift (run s5 4883) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def EI : PLift (run s5 4884) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def EK : PLift (run s5 4885) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def EO : PLift (run s5 4886) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeM : PLift (run s4 610) := ⟨branch g4 s5 610 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Ew.down, Ez.down, ED.down, EH.down, EI.down, EK.down, EO.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aeN : PLift (run s4 611) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def EU : PLift (run s5 4896) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def EW : PLift (run s5 4897) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def EY : PLift (run s5 4898) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def EZ : PLift (run s5 4900) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def E0 : PLift (run s5 4901) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def E4 : PLift (run s5 4902) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeO : PLift (run s4 612) := ⟨branch g4 s5 612 [0,1,2,4,5,6] (by decide +kernel) ⟨EU.down, EW.down, EY.down, EZ.down, E0.down, E4.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def E5 : PLift (run s5 4904) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def E9 : PLift (run s5 4905) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Fd : PLift (run s5 4906) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Fe : PLift (run s5 4907) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Fh : PLift (run s5 4908) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Fj : PLift (run s5 4910) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeP : PLift (run s4 613) := ⟨branch g4 s5 613 [0,1,2,3,4,6] (by decide +kernel) ⟨E5.down, E9.down, Fd.down, Fe.down, Fh.down, Fj.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aeQ : PLift (run s4 614) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b76 : PLift (run s3 76) := ⟨branch g3 s4 76 [1,2,3,4,5,6] (by decide +kernel) ⟨aeL.down, aeM.down, aeN.down, aeO.down, aeP.down, aeQ.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Fk : PLift (run s5 4928) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Fo : PLift (run s5 4929) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Fp : PLift (run s5 4931) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Fv : PLift (run s5 4932) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Fw : PLift (run s5 4934) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeR : PLift (run s4 616) := ⟨branch g4 s5 616 [0,1,3,4,6] (by decide +kernel) ⟨Fk.down, Fo.down, Fp.down, Fv.down, Fw.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Fy : PLift (run s5 4936) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Fz : PLift (run s5 4937) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def FH : PLift (run s5 4938) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def FU : PLift (run s5 4939) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def F3 : PLift (run s5 4940) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def F5 : PLift (run s5 4942) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeS : PLift (run s4 617) := ⟨branch g4 s5 617 [0,1,2,3,4,6] (by decide +kernel) ⟨Fy.down, Fz.down, FH.down, FU.down, F3.down, F5.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def F6 : PLift (run s5 4944) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def F7 : PLift (run s5 4945) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def F9 : PLift (run s5 4946) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ga : PLift (run s5 4947) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Gb : PLift (run s5 4948) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Gd : PLift (run s5 4950) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeT : PLift (run s4 618) := ⟨branch g4 s5 618 [0,1,2,3,4,6] (by decide +kernel) ⟨F6.down, F7.down, F9.down, Ga.down, Gb.down, Gd.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Gh : PLift (run s5 4952) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Gk : PLift (run s5 4953) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Gm : PLift (run s5 4954) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Gp : PLift (run s5 4955) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Gq : PLift (run s5 4956) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Gt : PLift (run s5 4958) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeU : PLift (run s4 619) := ⟨branch g4 s5 619 [0,1,2,3,4,6] (by decide +kernel) ⟨Gh.down, Gk.down, Gm.down, Gp.down, Gq.down, Gt.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aeV : PLift (run s4 620) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Gv : PLift (run s5 4968) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Gw : PLift (run s5 4969) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Gz : PLift (run s5 4970) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def GO : PLift (run s5 4971) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def GZ : PLift (run s5 4972) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def G7 : PLift (run s5 4974) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeW : PLift (run s4 621) := ⟨branch g4 s5 621 [0,1,2,3,4,6] (by decide +kernel) ⟨Gv.down, Gw.down, Gz.down, GO.down, GZ.down, G7.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b77 : PLift (run s3 77) := ⟨branch g3 s4 77 [0,1,2,3,4,5] (by decide +kernel) ⟨aeR.down, aeS.down, aeT.down, aeU.down, aeV.down, aeW.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def G8 : PLift (run s5 4994) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def H7 : PLift (run s5 4995) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ie : PLift (run s5 4996) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ih : PLift (run s5 4998) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeX : PLift (run s4 624) := ⟨branch g4 s5 624 [2,3,4,6] (by decide +kernel) ⟨G8.down, H7.down, Ie.down, Ih.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Ij : PLift (run s5 5001) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Io : PLift (run s5 5002) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ip : PLift (run s5 5003) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Iq : PLift (run s5 5004) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Iv : PLift (run s5 5006) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeY : PLift (run s4 625) := ⟨branch g4 s5 625 [1,2,3,4,6] (by decide +kernel) ⟨Ij.down, Io.down, Ip.down, Iq.down, Iv.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Iw : PLift (run s5 5017) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Iz : PLift (run s5 5018) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def IG : PLift (run s5 5019) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def IQ : PLift (run s5 5020) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def IT : PLift (run s5 5022) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aeZ : PLift (run s4 627) := ⟨branch g4 s5 627 [1,2,3,4,6] (by decide +kernel) ⟨Iw.down, Iz.down, IG.down, IQ.down, IT.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ae0 : PLift (run s4 628) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def IU : PLift (run s5 5033) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def I7 : PLift (run s5 5034) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def I8 : PLift (run s5 5035) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ja : PLift (run s5 5036) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Jb : PLift (run s5 5038) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ae1 : PLift (run s4 629) := ⟨branch g4 s5 629 [1,2,3,4,6] (by decide +kernel) ⟨IU.down, I7.down, I8.down, Ja.down, Jb.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b78 : PLift (run s3 78) := ⟨branch g3 s4 78 [0,1,3,4,5] (by decide +kernel) ⟨aeX.down, aeY.down, aeZ.down, ae0.down, ae1.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b9 : PLift (run s2 9) := ⟨branch g2 s3 9 [0,1,2,3,4,5,6] (by decide +kernel) ⟨b72.down, b73.down, b74.down, b75.down, b76.down, b77.down, b78.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Je : PLift (run s5 5129) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Jg : PLift (run s5 5130) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Jh : PLift (run s5 5131) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Jj : PLift (run s5 5132) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Jm : PLift (run s5 5133) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Jp : PLift (run s5 5134) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ae2 : PLift (run s4 641) := ⟨branch g4 s5 641 [1,2,3,4,5,6] (by decide +kernel) ⟨Je.down, Jg.down, Jh.down, Jj.down, Jm.down, Jp.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Jq : PLift (run s5 5145) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Jt : PLift (run s5 5146) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Jv : PLift (run s5 5148) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Jw : PLift (run s5 5149) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Jx : PLift (run s5 5150) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ae3 : PLift (run s4 643) := ⟨branch g4 s5 643 [1,2,4,5,6] (by decide +kernel) ⟨Jq.down, Jt.down, Jv.down, Jw.down, Jx.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Jy : PLift (run s5 5153) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JE : PLift (run s5 5154) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JG : PLift (run s5 5155) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JH : PLift (run s5 5156) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JI : PLift (run s5 5157) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JK : PLift (run s5 5158) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ae4 : PLift (run s4 644) := ⟨branch g4 s5 644 [1,2,3,4,5,6] (by decide +kernel) ⟨Jy.down, JE.down, JG.down, JH.down, JI.down, JK.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ae5 : PLift (run s4 645) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JL : PLift (run s5 5169) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JM : PLift (run s5 5170) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JN : PLift (run s5 5171) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JO : PLift (run s5 5172) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JQ : PLift (run s5 5173) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JR : PLift (run s5 5174) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ae6 : PLift (run s4 646) := ⟨branch g4 s5 646 [1,2,3,4,5,6] (by decide +kernel) ⟨JL.down, JM.down, JN.down, JO.down, JQ.down, JR.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b80 : PLift (run s3 80) := ⟨branch g3 s4 80 [1,3,4,5,6] (by decide +kernel) ⟨ae2.down, ae3.down, ae4.down, ae5.down, ae6.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def JT : PLift (run s5 5184) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def JX : PLift (run s5 5185) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def J4 : PLift (run s5 5186) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def J6 : PLift (run s5 5187) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ka : PLift (run s5 5188) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Kd : PLift (run s5 5189) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ae7 : PLift (run s4 648) := ⟨branch g4 s5 648 [0,1,2,3,4,5] (by decide +kernel) ⟨JT.down, JX.down, J4.down, J6.down, Ka.down, Kd.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Kh : PLift (run s5 5192) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qI : PLift (run s6 41544) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qJ : PLift (run s6 41545) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qK : PLift (run s6 41546) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qL : PLift (run s6 41547) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qM : PLift (run s6 41548) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qO : PLift (run s6 41549) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qP : PLift (run s6 41550) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Kj : PLift (run s5 5193) := ⟨branch g5 s6 5193 [0,1,2,3,4,5,6] (by decide +kernel) ⟨qI.down, qJ.down, qK.down, qL.down, qM.down, qO.down, qP.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Kk : PLift (run s5 5194) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Km : PLift (run s5 5196) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Kp : PLift (run s5 5197) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ae8 : PLift (run s4 649) := ⟨branch g4 s5 649 [0,1,2,4,5] (by decide +kernel) ⟨Kh.down, Kj.down, Kk.down, Km.down, Kp.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Kq : PLift (run s5 5200) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Kr : PLift (run s5 5201) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Kt : PLift (run s5 5202) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Kw : PLift (run s5 5203) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Kz : PLift (run s5 5204) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def KD : PLift (run s5 5205) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ae9 : PLift (run s4 650) := ⟨branch g4 s5 650 [0,1,2,3,4,5] (by decide +kernel) ⟨Kq.down, Kr.down, Kt.down, Kw.down, Kz.down, KD.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def KI : PLift (run s5 5208) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def KO : PLift (run s5 5209) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def KQ : PLift (run s5 5210) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def KR : PLift (run s5 5212) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def KV : PLift (run s5 5213) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afa : PLift (run s4 651) := ⟨branch g4 s5 651 [0,1,2,4,5] (by decide +kernel) ⟨KI.down, KO.down, KQ.down, KR.down, KV.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def KX : PLift (run s5 5216) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def KY : PLift (run s5 5217) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def K3 : PLift (run s5 5218) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def K5 : PLift (run s5 5219) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def K6 : PLift (run s5 5220) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def K8 : PLift (run s5 5221) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afb : PLift (run s4 652) := ⟨branch g4 s5 652 [0,1,2,3,4,5] (by decide +kernel) ⟨KX.down, KY.down, K3.down, K5.down, K6.down, K8.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Lb : PLift (run s5 5224) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Lc : PLift (run s5 5225) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ld : PLift (run s5 5226) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Lg : PLift (run s5 5228) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Lh : PLift (run s5 5229) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afc : PLift (run s4 653) := ⟨branch g4 s5 653 [0,1,2,4,5] (by decide +kernel) ⟨Lb.down, Lc.down, Ld.down, Lg.down, Lh.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Lj : PLift (run s5 5232) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Lk : PLift (run s5 5233) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Lq : PLift (run s5 5234) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ly : PLift (run s5 5235) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Lz : PLift (run s5 5236) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def LD : PLift (run s5 5237) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afd : PLift (run s4 654) := ⟨branch g4 s5 654 [0,1,2,3,4,5] (by decide +kernel) ⟨Lj.down, Lk.down, Lq.down, Ly.down, Lz.down, LD.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b81 : PLift (run s3 81) := ⟨branch g3 s4 81 [0,1,2,3,4,5,6] (by decide +kernel) ⟨ae7.down, ae8.down, ae9.down, afa.down, afb.down, afc.down, afd.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def LG : PLift (run s5 5249) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def LJ : PLift (run s5 5250) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def LL : PLift (run s5 5252) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def LO : PLift (run s5 5254) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afe : PLift (run s4 656) := ⟨branch g4 s5 656 [1,2,4,6] (by decide +kernel) ⟨LG.down, LJ.down, LL.down, LO.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def LQ : PLift (run s5 5257) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def LV : PLift (run s5 5258) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def LW : PLift (run s5 5259) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def LX : PLift (run s5 5260) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def LY : PLift (run s5 5262) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afg : PLift (run s4 657) := ⟨branch g4 s5 657 [1,2,3,4,6] (by decide +kernel) ⟨LQ.down, LV.down, LW.down, LX.down, LY.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def LZ : PLift (run s5 5265) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def L9 : PLift (run s5 5266) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Mb : PLift (run s5 5267) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Mc : PLift (run s5 5268) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Me : PLift (run s5 5270) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afh : PLift (run s4 658) := ⟨branch g4 s5 658 [1,2,3,4,6] (by decide +kernel) ⟨LZ.down, L9.down, Mb.down, Mc.down, Me.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Mh : PLift (run s5 5273) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Mj : PLift (run s5 5274) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ml : PLift (run s5 5276) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Mr : PLift (run s5 5278) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afi : PLift (run s4 659) := ⟨branch g4 s5 659 [1,2,4,6] (by decide +kernel) ⟨Mh.down, Mj.down, Ml.down, Mr.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Mt : PLift (run s5 5281) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Mv : PLift (run s5 5282) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Mw : PLift (run s5 5283) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Mz : PLift (run s5 5284) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ME : PLift (run s5 5286) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afj : PLift (run s4 660) := ⟨branch g4 s5 660 [1,2,3,4,6] (by decide +kernel) ⟨Mt.down, Mv.down, Mw.down, Mz.down, ME.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def afk : PLift (run s4 661) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def MJ : PLift (run s5 5297) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ML : PLift (run s5 5298) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def MO : PLift (run s5 5299) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def MQ : PLift (run s5 5300) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def MW : PLift (run s5 5302) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afl : PLift (run s4 662) := ⟨branch g4 s5 662 [1,2,3,4,6] (by decide +kernel) ⟨MJ.down, ML.down, MO.down, MQ.down, MW.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b82 : PLift (run s3 82) := ⟨branch g3 s4 82 [0,1,2,3,4,5,6] (by decide +kernel) ⟨afe.down, afg.down, afh.down, afi.down, afj.down, afk.down, afl.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def afm : PLift (run s4 665) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def MY : PLift (run s5 5328) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def MZ : PLift (run s5 5329) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def M4 : PLift (run s5 5330) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def M5 : PLift (run s5 5331) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def M6 : PLift (run s5 5334) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afn : PLift (run s4 666) := ⟨branch g4 s5 666 [0,1,2,3,6] (by decide +kernel) ⟨MY.down, MZ.down, M4.down, M5.down, M6.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def afo : PLift (run s4 667) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afq : PLift (run s4 668) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afr : PLift (run s4 669) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afs : PLift (run s4 670) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b83 : PLift (run s3 83) := ⟨branch g3 s4 83 [1,2,3,4,5,6] (by decide +kernel) ⟨afm.down, afn.down, afo.down, afq.down, afr.down, afs.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def M7 : PLift (run s5 5376) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def M8 : PLift (run s5 5377) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nb : PLift (run s5 5378) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nc : PLift (run s5 5380) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nh : PLift (run s5 5381) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ni : PLift (run s5 5382) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afu : PLift (run s4 672) := ⟨branch g4 s5 672 [0,1,2,4,5,6] (by decide +kernel) ⟨M7.down, M8.down, Nb.down, Nc.down, Nh.down, Ni.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Nj : PLift (run s5 5384) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nk : PLift (run s5 5385) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nl : PLift (run s5 5386) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nm : PLift (run s5 5388) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Np : PLift (run s5 5389) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nq : PLift (run s5 5390) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afv : PLift (run s4 673) := ⟨branch g4 s5 673 [0,1,2,4,5,6] (by decide +kernel) ⟨Nj.down, Nk.down, Nl.down, Nm.down, Np.down, Nq.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def afw : PLift (run s4 674) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afx : PLift (run s4 675) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nr : PLift (run s5 5408) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nt : PLift (run s5 5409) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nu : PLift (run s5 5410) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nv : PLift (run s5 5412) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Nw : PLift (run s5 5413) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ny : PLift (run s5 5414) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afy : PLift (run s4 676) := ⟨branch g4 s5 676 [0,1,2,4,5,6] (by decide +kernel) ⟨Nr.down, Nt.down, Nu.down, Nv.down, Nw.down, Ny.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def afz : PLift (run s4 677) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afA : PLift (run s4 678) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b84 : PLift (run s3 84) := ⟨branch g3 s4 84 [0,1,2,3,4,5,6] (by decide +kernel) ⟨afu.down, afv.down, afw.down, afx.down, afy.down, afz.down, afA.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Nz : PLift (run s5 5440) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def NA : PLift (run s5 5441) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ND : PLift (run s5 5443) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def NR : PLift (run s5 5444) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def NU : PLift (run s5 5445) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def NV : PLift (run s5 5446) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afB : PLift (run s4 680) := ⟨branch g4 s5 680 [0,1,3,4,5,6] (by decide +kernel) ⟨Nz.down, NA.down, ND.down, NR.down, NU.down, NV.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def NW : PLift (run s5 5448) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def NY : PLift (run s5 5449) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def N5 : PLift (run s5 5451) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def N7 : PLift (run s5 5452) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def N8 : PLift (run s5 5453) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def N9 : PLift (run s5 5454) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afC : PLift (run s4 681) := ⟨branch g4 s5 681 [0,1,3,4,5,6] (by decide +kernel) ⟨NW.down, NY.down, N5.down, N7.down, N8.down, N9.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Oa : PLift (run s5 5464) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ob : PLift (run s5 5465) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Oc : PLift (run s5 5468) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Od : PLift (run s5 5469) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Oe : PLift (run s5 5470) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afD : PLift (run s4 683) := ⟨branch g4 s5 683 [0,1,4,5,6] (by decide +kernel) ⟨Oa.down, Ob.down, Oc.down, Od.down, Oe.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Oi : PLift (run s5 5472) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Oj : PLift (run s5 5473) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ol : PLift (run s5 5476) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Om : PLift (run s5 5477) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Oo : PLift (run s5 5478) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afE : PLift (run s4 684) := ⟨branch g4 s5 684 [0,1,4,5,6] (by decide +kernel) ⟨Oi.down, Oj.down, Ol.down, Om.down, Oo.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b85 : PLift (run s3 85) := ⟨branch g3 s4 85 [0,1,3,4] (by decide +kernel) ⟨afB.down, afC.down, afD.down, afE.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Oq : PLift (run s5 5506) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ot : PLift (run s5 5508) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ou : PLift (run s5 5509) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ov : PLift (run s5 5510) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afF : PLift (run s4 688) := ⟨branch g4 s5 688 [2,4,5,6] (by decide +kernel) ⟨Oq.down, Ot.down, Ou.down, Ov.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def afG : PLift (run s4 689) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afH : PLift (run s4 690) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ow : PLift (run s5 5530) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ox : PLift (run s5 5532) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Oy : PLift (run s5 5533) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Oz : PLift (run s5 5534) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afI : PLift (run s4 691) := ⟨branch g4 s5 691 [2,4,5,6] (by decide +kernel) ⟨Ow.down, Ox.down, Oy.down, Oz.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def afJ : PLift (run s4 692) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afK : PLift (run s4 693) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afL : PLift (run s4 694) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b86 : PLift (run s3 86) := ⟨branch g3 s4 86 [0,1,2,3,4,5,6] (by decide +kernel) ⟨afF.down, afG.down, afH.down, afI.down, afJ.down, afK.down, afL.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b10 : PLift (run s2 10) := ⟨branch g2 s3 10 [0,1,2,3,4,5,6] (by decide +kernel) ⟨b80.down, b81.down, b82.down, b83.down, b84.down, b85.down, b86.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def OC : PLift (run s5 5641) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def OD : PLift (run s5 5642) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def OE : PLift (run s5 5643) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def OH : PLift (run s5 5644) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def OI : PLift (run s5 5645) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def OJ : PLift (run s5 5646) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afM : PLift (run s4 705) := ⟨branch g4 s5 705 [1,2,3,4,5,6] (by decide +kernel) ⟨OC.down, OD.down, OE.down, OH.down, OI.down, OJ.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def OL : PLift (run s5 5648) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def OO : PLift (run s5 5650) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def OP : PLift (run s5 5651) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def OQ : PLift (run s5 5652) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def OT : PLift (run s5 5653) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def OV : PLift (run s5 5654) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afN : PLift (run s4 706) := ⟨branch g4 s5 706 [0,2,3,4,5,6] (by decide +kernel) ⟨OL.down, OO.down, OP.down, OQ.down, OT.down, OV.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def O1 : PLift (run s5 5656) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def O2 : PLift (run s5 5658) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def O4 : PLift (run s5 5659) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def O5 : PLift (run s5 5660) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def O6 : PLift (run s5 5661) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def O7 : PLift (run s5 5662) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afO : PLift (run s4 707) := ⟨branch g4 s5 707 [0,2,3,4,5,6] (by decide +kernel) ⟨O1.down, O2.down, O4.down, O5.down, O6.down, O7.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def afP : PLift (run s4 708) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def O8 : PLift (run s5 5672) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def O9 : PLift (run s5 5673) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Pd : PLift (run s5 5674) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Pe : PLift (run s5 5675) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Pq : PLift (run s5 5676) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Pv : PLift (run s5 5677) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Pw : PLift (run s5 5678) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afQ : PLift (run s4 709) := ⟨branch g4 s5 709 [0,1,2,3,4,5,6] (by decide +kernel) ⟨O8.down, O9.down, Pd.down, Pe.down, Pq.down, Pv.down, Pw.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def afR : PLift (run s4 710) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b88 : PLift (run s3 88) := ⟨branch g3 s4 88 [1,2,3,4,5,6] (by decide +kernel) ⟨afM.down, afN.down, afO.down, afP.down, afQ.down, afR.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def afS : PLift (run s4 713) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afT : PLift (run s4 714) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afU : PLift (run s4 715) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afV : PLift (run s4 716) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afW : PLift (run s4 717) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afX : PLift (run s4 718) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b89 : PLift (run s3 89) := ⟨branch g3 s4 89 [1,2,3,4,5,6] (by decide +kernel) ⟨afS.down, afT.down, afU.down, afV.down, afW.down, afX.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def afY : PLift (run s4 721) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Py : PLift (run s5 5776) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Pz : PLift (run s5 5777) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def PW : PLift (run s5 5778) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def P7 : PLift (run s5 5779) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def P9 : PLift (run s5 5780) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qa : PLift (run s5 5781) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qb : PLift (run s5 5782) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def afZ : PLift (run s4 722) := ⟨branch g4 s5 722 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Py.down, Pz.down, PW.down, P7.down, P9.down, Qa.down, Qb.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Qc : PLift (run s5 5784) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qd : PLift (run s5 5786) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qe : PLift (run s5 5788) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qg : PLift (run s5 5789) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qj : PLift (run s5 5790) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def af0 : PLift (run s4 723) := ⟨branch g4 s5 723 [0,2,4,5,6] (by decide +kernel) ⟨Qc.down, Qd.down, Qe.down, Qg.down, Qj.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def af2 : PLift (run s4 724) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qk : PLift (run s5 5800) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ql : PLift (run s5 5801) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qm : PLift (run s5 5802) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qo : PLift (run s5 5803) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qr : PLift (run s5 5804) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qt : PLift (run s5 5805) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qv : PLift (run s5 5806) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def af3 : PLift (run s4 725) := ⟨branch g4 s5 725 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Qk.down, Ql.down, Qm.down, Qo.down, Qr.down, Qt.down, Qv.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def af4 : PLift (run s4 726) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b90 : PLift (run s3 90) := ⟨branch g3 s4 90 [1,2,3,4,5,6] (by decide +kernel) ⟨afY.down, afZ.down, af0.down, af2.down, af3.down, af4.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def af5 : PLift (run s4 729) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def af6 : PLift (run s4 730) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qw : PLift (run s5 5848) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qy : PLift (run s5 5850) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Qz : PLift (run s5 5851) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QC : PLift (run s5 5852) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QD : PLift (run s5 5853) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QE : PLift (run s5 5854) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def af7 : PLift (run s4 731) := ⟨branch g4 s5 731 [0,2,3,4,5,6] (by decide +kernel) ⟨Qw.down, Qy.down, Qz.down, QC.down, QD.down, QE.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def af8 : PLift (run s4 732) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def af9 : PLift (run s4 733) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aga : PLift (run s4 734) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b91 : PLift (run s3 91) := ⟨branch g3 s4 91 [1,2,3,4,5,6] (by decide +kernel) ⟨af5.down, af6.down, af7.down, af8.down, af9.down, aga.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def QG : PLift (run s5 5896) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QH : PLift (run s5 5897) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QI : PLift (run s5 5898) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QJ : PLift (run s5 5900) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QN : PLift (run s5 5901) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QO : PLift (run s5 5902) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agb : PLift (run s4 737) := ⟨branch g4 s5 737 [0,1,2,4,5,6] (by decide +kernel) ⟨QG.down, QH.down, QI.down, QJ.down, QN.down, QO.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def QS : PLift (run s5 5912) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QV : PLift (run s5 5914) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QW : PLift (run s5 5915) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QX : PLift (run s5 5916) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QY : PLift (run s5 5917) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def QZ : PLift (run s5 5918) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agc : PLift (run s4 739) := ⟨branch g4 s5 739 [0,2,3,4,5,6] (by decide +kernel) ⟨QS.down, QV.down, QW.down, QX.down, QY.down, QZ.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def agd : PLift (run s4 740) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Q7 : PLift (run s5 5928) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Q8 : PLift (run s5 5930) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ra : PLift (run s5 5931) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Rb : PLift (run s5 5932) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Rd : PLift (run s5 5933) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Rg : PLift (run s5 5934) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agf : PLift (run s4 741) := ⟨branch g4 s5 741 [0,2,3,4,5,6] (by decide +kernel) ⟨Q7.down, Q8.down, Ra.down, Rb.down, Rd.down, Rg.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b92 : PLift (run s3 92) := ⟨branch g3 s4 92 [1,3,4,5] (by decide +kernel) ⟨agb.down, agc.down, agd.down, agf.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Rh : PLift (run s5 5960) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ri : PLift (run s5 5961) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Rj : PLift (run s5 5963) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Rk : PLift (run s5 5964) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Rm : PLift (run s5 5965) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ro : PLift (run s5 5966) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agg : PLift (run s4 745) := ⟨branch g4 s5 745 [0,1,3,4,5,6] (by decide +kernel) ⟨Rh.down, Ri.down, Rj.down, Rk.down, Rm.down, Ro.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def agh : PLift (run s4 746) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agi : PLift (run s4 747) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Rq : PLift (run s5 5992) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Rr : PLift (run s5 5993) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Rw : PLift (run s5 5994) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ry : PLift (run s5 5995) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Rz : PLift (run s5 5996) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def RD : PLift (run s5 5997) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def RH : PLift (run s5 5998) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agj : PLift (run s4 749) := ⟨branch g4 s5 749 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Rq.down, Rr.down, Rw.down, Ry.down, Rz.down, RD.down, RH.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def agk : PLift (run s4 750) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b93 : PLift (run s3 93) := ⟨branch g3 s4 93 [1,2,3,5,6] (by decide +kernel) ⟨agg.down, agh.down, agi.down, agj.down, agk.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def agl : PLift (run s4 753) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agn : PLift (run s4 754) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agp : PLift (run s4 755) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agq : PLift (run s4 756) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agr : PLift (run s4 757) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ags : PLift (run s4 758) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b94 : PLift (run s3 94) := ⟨branch g3 s4 94 [1,2,3,4,5,6] (by decide +kernel) ⟨agl.down, agn.down, agp.down, agq.down, agr.down, ags.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b11 : PLift (run s2 11) := ⟨branch g2 s3 11 [0,1,2,3,4,5,6] (by decide +kernel) ⟨b88.down, b89.down, b90.down, b91.down, b92.down, b93.down, b94.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def RJ : PLift (run s5 6208) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def RK : PLift (run s5 6209) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def RM : PLift (run s5 6210) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def RO : PLift (run s5 6211) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def RP : PLift (run s5 6212) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def RQ : PLift (run s5 6213) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def RU : PLift (run s5 6214) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agt : PLift (run s4 776) := ⟨branch g4 s5 776 [0,1,2,3,4,5,6] (by decide +kernel) ⟨RJ.down, RK.down, RM.down, RO.down, RP.down, RQ.down, RU.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def RV : PLift (run s5 6216) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def RW : PLift (run s5 6217) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def RY : PLift (run s5 6218) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def RZ : PLift (run s5 6219) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def R5 : PLift (run s5 6220) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def R6 : PLift (run s5 6221) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agu : PLift (run s4 777) := ⟨branch g4 s5 777 [0,1,2,3,4,5] (by decide +kernel) ⟨RV.down, RW.down, RY.down, RZ.down, R5.down, R6.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def R8 : PLift (run s5 6224) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def R9 : PLift (run s5 6225) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Sd : PLift (run s5 6226) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Se : PLift (run s5 6227) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Sj : PLift (run s5 6228) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Sl : PLift (run s5 6229) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Sm : PLift (run s5 6230) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agv : PLift (run s4 778) := ⟨branch g4 s5 778 [0,1,2,3,4,5,6] (by decide +kernel) ⟨R8.down, R9.down, Sd.down, Se.down, Sj.down, Sl.down, Sm.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Sz : PLift (run s5 6232) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def SD : PLift (run s5 6233) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def SH : PLift (run s5 6234) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def SI : PLift (run s5 6236) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def SK : PLift (run s5 6237) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agw : PLift (run s4 779) := ⟨branch g4 s5 779 [0,1,2,4,5] (by decide +kernel) ⟨Sz.down, SD.down, SH.down, SI.down, SK.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def SM : PLift (run s5 6240) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def SN : PLift (run s5 6241) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def SO : PLift (run s5 6242) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def SX : PLift (run s5 6243) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def SY : PLift (run s5 6244) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def SZ : PLift (run s5 6245) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agx : PLift (run s4 780) := ⟨branch g4 s5 780 [0,1,2,3,4,5] (by decide +kernel) ⟨SM.down, SN.down, SO.down, SX.down, SY.down, SZ.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def S5 : PLift (run s5 6248) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def S6 : PLift (run s5 6249) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def S7 : PLift (run s5 6250) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def S8 : PLift (run s5 6252) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def S9 : PLift (run s5 6253) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agy : PLift (run s4 781) := ⟨branch g4 s5 781 [0,1,2,4,5] (by decide +kernel) ⟨S5.down, S6.down, S7.down, S8.down, S9.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Tf : PLift (run s5 6256) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Tj : PLift (run s5 6257) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Tk : PLift (run s5 6258) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Tm : PLift (run s5 6259) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Tv : PLift (run s5 6260) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Tw : PLift (run s5 6261) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Tz : PLift (run s5 6262) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agz : PLift (run s4 782) := ⟨branch g4 s5 782 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Tf.down, Tj.down, Tk.down, Tm.down, Tv.down, Tw.down, Tz.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b97 : PLift (run s3 97) := ⟨branch g3 s4 97 [0,1,2,3,4,5,6] (by decide +kernel) ⟨agt.down, agu.down, agv.down, agw.down, agx.down, agy.down, agz.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def TD : PLift (run s5 6272) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def TJ : PLift (run s5 6273) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def TK : PLift (run s5 6274) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def TQ : PLift (run s5 6275) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def TU : PLift (run s5 6276) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def TW : PLift (run s5 6277) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agA : PLift (run s4 784) := ⟨branch g4 s5 784 [0,1,2,3,4,5] (by decide +kernel) ⟨TD.down, TJ.down, TK.down, TQ.down, TU.down, TW.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def TY : PLift (run s5 6280) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def T8 : PLift (run s5 6281) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def T9 : PLift (run s5 6282) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ud : PLift (run s5 6283) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ue : PLift (run s5 6284) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Uh : PLift (run s5 6285) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Uj : PLift (run s5 6286) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agB : PLift (run s4 785) := ⟨branch g4 s5 785 [0,1,2,3,4,5,6] (by decide +kernel) ⟨TY.down, T8.down, T9.down, Ud.down, Ue.down, Uh.down, Uj.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Uk : PLift (run s5 6288) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Um : PLift (run s5 6289) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Uq : PLift (run s5 6290) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ur : PLift (run s5 6291) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ut : PLift (run s5 6292) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Uv : PLift (run s5 6293) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Uw : PLift (run s5 6294) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agC : PLift (run s4 786) := ⟨branch g4 s5 786 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Uk.down, Um.down, Uq.down, Ur.down, Ut.down, Uv.down, Uw.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Uz : PLift (run s5 6296) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def UC : PLift (run s5 6297) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def UF : PLift (run s5 6300) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def UG : PLift (run s5 6301) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agD : PLift (run s4 787) := ⟨branch g4 s5 787 [0,1,4,5] (by decide +kernel) ⟨Uz.down, UC.down, UF.down, UG.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def UK : PLift (run s5 6304) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def UN : PLift (run s5 6305) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def UO : PLift (run s5 6306) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def UZ : PLift (run s5 6307) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def U4 : PLift (run s5 6308) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def U5 : PLift (run s5 6310) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agE : PLift (run s4 788) := ⟨branch g4 s5 788 [0,1,2,3,4,6] (by decide +kernel) ⟨UK.down, UN.down, UO.down, UZ.down, U4.down, U5.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def U6 : PLift (run s5 6312) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def U7 : PLift (run s5 6313) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def U8 : PLift (run s5 6314) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def U9 : PLift (run s5 6315) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vc : PLift (run s5 6316) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vd : PLift (run s5 6318) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agF : PLift (run s4 789) := ⟨branch g4 s5 789 [0,1,2,3,4,6] (by decide +kernel) ⟨U6.down, U7.down, U8.down, U9.down, Vc.down, Vd.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Ve : PLift (run s5 6320) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vf : PLift (run s5 6321) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vg : PLift (run s5 6322) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vh : PLift (run s5 6323) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vi : PLift (run s5 6324) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vk : PLift (run s5 6325) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vm : PLift (run s5 6326) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agG : PLift (run s4 790) := ⟨branch g4 s5 790 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Ve.down, Vf.down, Vg.down, Vh.down, Vi.down, Vk.down, Vm.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b98 : PLift (run s3 98) := ⟨branch g3 s4 98 [0,1,2,3,4,5,6] (by decide +kernel) ⟨agA.down, agB.down, agC.down, agD.down, agE.down, agF.down, agG.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Vq : PLift (run s5 6344) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vr : PLift (run s5 6345) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vt : PLift (run s5 6346) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vv : PLift (run s5 6348) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vw : PLift (run s5 6349) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Vz : PLift (run s5 6350) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agH : PLift (run s4 793) := ⟨branch g4 s5 793 [0,1,2,4,5,6] (by decide +kernel) ⟨Vq.down, Vr.down, Vt.down, Vv.down, Vw.down, Vz.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def VA : PLift (run s5 6360) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def VE : PLift (run s5 6362) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def VF : PLift (run s5 6363) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def VJ : PLift (run s5 6364) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def VK : PLift (run s5 6365) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agI : PLift (run s4 795) := ⟨branch g4 s5 795 [0,2,3,4,5] (by decide +kernel) ⟨VA.down, VE.down, VF.down, VJ.down, VK.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def agJ : PLift (run s4 796) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def VN : PLift (run s5 6376) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def VO : PLift (run s5 6377) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def VY : PLift (run s5 6378) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def VZ : PLift (run s5 6379) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def V0 : PLift (run s5 6381) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def V5 : PLift (run s5 6382) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agK : PLift (run s4 797) := ⟨branch g4 s5 797 [0,1,2,3,5,6] (by decide +kernel) ⟨VN.down, VO.down, VY.down, VZ.down, V0.down, V5.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b99 : PLift (run s3 99) := ⟨branch g3 s4 99 [1,3,4,5] (by decide +kernel) ⟨agH.down, agI.down, agJ.down, agK.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def V6 : PLift (run s5 6400) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def V7 : PLift (run s5 6401) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def V8 : PLift (run s5 6402) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def V9 : PLift (run s5 6403) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qQ : PLift (run s6 51233) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qU : PLift (run s6 51234) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qV : PLift (run s6 51236) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qW : PLift (run s6 51237) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def qX : PLift (run s6 51238) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wa : PLift (run s5 6404) := ⟨branch g5 s6 6404 [1,2,4,5,6] (by decide +kernel) ⟨qQ.down, qU.down, qV.down, qW.down, qX.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Wb : PLift (run s5 6405) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wd : PLift (run s5 6406) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agL : PLift (run s4 800) := ⟨branch g4 s5 800 [0,1,2,3,4,5,6] (by decide +kernel) ⟨V6.down, V7.down, V8.down, V9.down, Wa.down, Wb.down, Wd.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Wf : PLift (run s5 6408) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wg : PLift (run s5 6409) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wh : PLift (run s5 6410) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wi : PLift (run s5 6411) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wj : PLift (run s5 6412) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wk : PLift (run s5 6413) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wm : PLift (run s5 6414) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agM : PLift (run s4 801) := ⟨branch g4 s5 801 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Wf.down, Wg.down, Wh.down, Wi.down, Wj.down, Wk.down, Wm.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Wn : PLift (run s5 6416) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wq : PLift (run s5 6417) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wr : PLift (run s5 6418) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ws : PLift (run s5 6419) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wt : PLift (run s5 6420) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Wv : PLift (run s5 6421) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ww : PLift (run s5 6422) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agN : PLift (run s4 802) := ⟨branch g4 s5 802 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Wn.down, Wq.down, Wr.down, Ws.down, Wt.down, Wv.down, Ww.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Wz : PLift (run s5 6425) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WA : PLift (run s5 6426) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WB : PLift (run s5 6427) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WC : PLift (run s5 6428) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WE : PLift (run s5 6429) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agO : PLift (run s4 803) := ⟨branch g4 s5 803 [1,2,3,4,5] (by decide +kernel) ⟨Wz.down, WA.down, WB.down, WC.down, WE.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def qZ : PLift (run s6 51456) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def q5 : PLift (run s6 51457) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def q6 : PLift (run s6 51458) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def q7 : PLift (run s6 51460) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def q8 : PLift (run s6 51461) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def q9 : PLift (run s6 51462) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WH : PLift (run s5 6432) := ⟨branch g5 s6 6432 [0,1,2,4,5,6] (by decide +kernel) ⟨qZ.down, q5.down, q6.down, q7.down, q8.down, q9.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def WI : PLift (run s5 6433) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WJ : PLift (run s5 6434) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WK : PLift (run s5 6436) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WL : PLift (run s5 6437) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WM : PLift (run s5 6438) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agP : PLift (run s4 804) := ⟨branch g4 s5 804 [0,1,2,4,5,6] (by decide +kernel) ⟨WH.down, WI.down, WJ.down, WK.down, WL.down, WM.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def rD : PLift (run s6 51520) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def rE : PLift (run s6 51521) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def rF : PLift (run s6 51524) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def rG : PLift (run s6 51525) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def rH : PLift (run s6 51526) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WO : PLift (run s5 6440) := ⟨branch g5 s6 6440 [0,1,4,5,6] (by decide +kernel) ⟨rD.down, rE.down, rF.down, rG.down, rH.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def WQ : PLift (run s5 6441) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WR : PLift (run s5 6442) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WS : PLift (run s5 6444) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WT : PLift (run s5 6445) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agQ : PLift (run s4 805) := ⟨branch g4 s5 805 [0,1,2,4,5] (by decide +kernel) ⟨WO.down, WQ.down, WR.down, WS.down, WT.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def WV : PLift (run s5 6448) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WX : PLift (run s5 6449) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def WZ : PLift (run s5 6450) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def W0 : PLift (run s5 6452) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def W2 : PLift (run s5 6453) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def W3 : PLift (run s5 6454) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agR : PLift (run s4 806) := ⟨branch g4 s5 806 [0,1,2,4,5,6] (by decide +kernel) ⟨WV.down, WX.down, WZ.down, W0.down, W2.down, W3.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def agS : PLift (run s3 100) := ⟨branch g3 s4 100 [0,1,2,3,4,5,6] (by decide +kernel) ⟨agL.down, agM.down, agN.down, agO.down, agP.down, agQ.down, agR.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def W5 : PLift (run s5 6464) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def W7 : PLift (run s5 6465) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def W8 : PLift (run s5 6466) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def W9 : PLift (run s5 6467) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xb : PLift (run s5 6468) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xc : PLift (run s5 6469) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xd : PLift (run s5 6470) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agT : PLift (run s4 808) := ⟨branch g4 s5 808 [0,1,2,3,4,5,6] (by decide +kernel) ⟨W5.down, W7.down, W8.down, W9.down, Xb.down, Xc.down, Xd.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Xf : PLift (run s5 6472) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xg : PLift (run s5 6473) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xh : PLift (run s5 6474) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xj : PLift (run s5 6475) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xk : PLift (run s5 6476) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xl : PLift (run s5 6477) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xm : PLift (run s5 6478) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agU : PLift (run s4 809) := ⟨branch g4 s5 809 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Xf.down, Xg.down, Xh.down, Xj.down, Xk.down, Xl.down, Xm.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Xn : PLift (run s5 6480) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xo : PLift (run s5 6481) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xp : PLift (run s5 6482) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xq : PLift (run s5 6483) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xr : PLift (run s5 6484) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xt : PLift (run s5 6485) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xv : PLift (run s5 6486) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agV : PLift (run s4 810) := ⟨branch g4 s5 810 [0,1,2,3,4,5,6] (by decide +kernel) ⟨Xn.down, Xo.down, Xp.down, Xq.down, Xr.down, Xt.down, Xv.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def agW : PLift (run s4 812) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xw : PLift (run s5 6504) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xx : PLift (run s5 6505) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xy : PLift (run s5 6507) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Xz : PLift (run s5 6508) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XB : PLift (run s5 6509) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XC : PLift (run s5 6510) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agX : PLift (run s4 813) := ⟨branch g4 s5 813 [0,1,3,4,5,6] (by decide +kernel) ⟨Xw.down, Xx.down, Xy.down, Xz.down, XB.down, XC.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def XD : PLift (run s5 6512) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XE : PLift (run s5 6513) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XF : PLift (run s5 6514) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XG : PLift (run s5 6515) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XH : PLift (run s5 6516) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XL : PLift (run s5 6517) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XM : PLift (run s5 6518) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def agY : PLift (run s4 814) := ⟨branch g4 s5 814 [0,1,2,3,4,5,6] (by decide +kernel) ⟨XD.down, XE.down, XF.down, XG.down, XH.down, XL.down, XM.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def agZ : PLift (run s3 101) := ⟨branch g3 s4 101 [0,1,2,4,5,6] (by decide +kernel) ⟨agT.down, agU.down, agV.down, agW.down, agX.down, agY.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ag0 : PLift (run s4 817) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XO : PLift (run s5 6545) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XP : PLift (run s5 6546) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XQ : PLift (run s5 6548) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ag1 : PLift (run s4 818) := ⟨branch g4 s5 818 [1,2,4] (by decide +kernel) ⟨XO.down, XP.down, XQ.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def XR : PLift (run s5 6553) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XS : PLift (run s5 6554) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XT : PLift (run s5 6555) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def XZ : PLift (run s5 6556) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ag2 : PLift (run s4 819) := ⟨branch g4 s5 819 [1,2,3,4] (by decide +kernel) ⟨XR.down, XS.down, XT.down, XZ.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ag3 : PLift (run s4 820) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def X0 : PLift (run s5 6570) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yb : PLift (run s5 6571) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yc : PLift (run s5 6572) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ag4 : PLift (run s4 821) := ⟨branch g4 s5 821 [2,3,4] (by decide +kernel) ⟨X0.down, Yb.down, Yc.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Yd : PLift (run s5 6577) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yf : PLift (run s5 6578) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yh : PLift (run s5 6579) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yj : PLift (run s5 6580) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ag5 : PLift (run s4 822) := ⟨branch g4 s5 822 [1,2,3,4] (by decide +kernel) ⟨Yd.down, Yf.down, Yh.down, Yj.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ag6 : PLift (run s3 102) := ⟨branch g3 s4 102 [1,2,3,4,5,6] (by decide +kernel) ⟨ag0.down, ag1.down, ag2.down, ag3.down, ag4.down, ag5.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b12 : PLift (run s2 12) := ⟨branch g2 s3 12 [1,2,3,4,5,6] (by decide +kernel) ⟨b97.down, b98.down, b99.down, agS.down, agZ.down, ag6.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ag7 : PLift (run s4 832) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yk : PLift (run s5 6665) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yl : PLift (run s5 6666) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Ym : PLift (run s5 6667) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yn : PLift (run s5 6668) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yo : PLift (run s5 6669) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yp : PLift (run s5 6670) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ag8 : PLift (run s4 833) := ⟨branch g4 s5 833 [1,2,3,4,5,6] (by decide +kernel) ⟨Yk.down, Yl.down, Ym.down, Yn.down, Yo.down, Yp.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ag9 : PLift (run s4 834) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yq : PLift (run s5 6689) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yr : PLift (run s5 6690) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yt : PLift (run s5 6691) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yv : PLift (run s5 6692) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yw : PLift (run s5 6693) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yx : PLift (run s5 6694) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aha : PLift (run s4 836) := ⟨branch g4 s5 836 [1,2,3,4,5,6] (by decide +kernel) ⟨Yq.down, Yr.down, Yt.down, Yv.down, Yw.down, Yx.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Yy : PLift (run s5 6697) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Yz : PLift (run s5 6698) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YA : PLift (run s5 6699) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YB : PLift (run s5 6700) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YC : PLift (run s5 6701) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YH : PLift (run s5 6702) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahb : PLift (run s4 837) := ⟨branch g4 s5 837 [1,2,3,4,5,6] (by decide +kernel) ⟨Yy.down, Yz.down, YA.down, YB.down, YC.down, YH.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahc : PLift (run s4 838) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahd : PLift (run s3 104) := ⟨branch g3 s4 104 [0,1,2,4,5,6] (by decide +kernel) ⟨ag7.down, ag8.down, ag9.down, aha.down, ahb.down, ahc.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def YI : PLift (run s5 6721) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YJ : PLift (run s5 6722) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YM : PLift (run s5 6723) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YN : PLift (run s5 6724) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YO : PLift (run s5 6725) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YP : PLift (run s5 6726) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahe : PLift (run s4 840) := ⟨branch g4 s5 840 [1,2,3,4,5,6] (by decide +kernel) ⟨YI.down, YJ.down, YM.down, YN.down, YO.down, YP.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahf : PLift (run s4 841) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahg : PLift (run s4 842) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YQ : PLift (run s5 6745) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YS : PLift (run s5 6746) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YV : PLift (run s5 6747) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def YZ : PLift (run s5 6749) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Y0 : PLift (run s5 6750) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahh : PLift (run s4 843) := ⟨branch g4 s5 843 [1,2,3,5,6] (by decide +kernel) ⟨YQ.down, YS.down, YV.down, YZ.down, Y0.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahi : PLift (run s4 844) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahj : PLift (run s4 845) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahk : PLift (run s4 846) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahl : PLift (run s3 105) := ⟨branch g3 s4 105 [0,1,2,3,4,5,6] (by decide +kernel) ⟨ahe.down, ahf.down, ahg.down, ahh.down, ahi.down, ahj.down, ahk.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Y1 : PLift (run s5 6793) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Y3 : PLift (run s5 6794) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Y4 : PLift (run s5 6795) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Y5 : PLift (run s5 6796) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Y6 : PLift (run s5 6797) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Y7 : PLift (run s5 6798) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahm : PLift (run s4 849) := ⟨branch g4 s5 849 [1,2,3,4,5,6] (by decide +kernel) ⟨Y1.down, Y3.down, Y4.down, Y5.down, Y6.down, Y7.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Y8 : PLift (run s5 6809) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Y9 : PLift (run s5 6810) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zb : PLift (run s5 6813) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zd : PLift (run s5 6814) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahn : PLift (run s4 851) := ⟨branch g4 s5 851 [1,2,5,6] (by decide +kernel) ⟨Y8.down, Y9.down, Zb.down, Zd.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Ze : PLift (run s5 6817) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zj : PLift (run s5 6818) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zk : PLift (run s5 6819) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zl : PLift (run s5 6820) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zm : PLift (run s5 6822) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aho : PLift (run s4 852) := ⟨branch g4 s5 852 [1,2,3,4,6] (by decide +kernel) ⟨Ze.down, Zj.down, Zk.down, Zl.down, Zm.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Zn : PLift (run s5 6825) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zo : PLift (run s5 6826) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zp : PLift (run s5 6827) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zq : PLift (run s5 6828) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zr : PLift (run s5 6829) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zt : PLift (run s5 6830) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahp : PLift (run s4 853) := ⟨branch g4 s5 853 [1,2,3,4,5,6] (by decide +kernel) ⟨Zn.down, Zo.down, Zp.down, Zq.down, Zr.down, Zt.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahq : PLift (run s3 106) := ⟨branch g3 s4 106 [1,3,4,5] (by decide +kernel) ⟨ahm.down, ahn.down, aho.down, ahp.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def Zu : PLift (run s5 6857) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zv : PLift (run s5 6858) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zw : PLift (run s5 6860) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zy : PLift (run s5 6861) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Zz : PLift (run s5 6862) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahr : PLift (run s4 857) := ⟨branch g4 s5 857 [1,2,4,5,6] (by decide +kernel) ⟨Zu.down, Zv.down, Zw.down, Zy.down, Zz.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahs : PLift (run s4 858) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aht : PLift (run s4 859) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahu : PLift (run s4 860) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahv : PLift (run s4 861) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahw : PLift (run s4 862) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahx : PLift (run s3 107) := ⟨branch g3 s4 107 [1,2,3,4,5,6] (by decide +kernel) ⟨ahr.down, ahs.down, aht.down, ahu.down, ahv.down, ahw.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahy : PLift (run s4 864) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZD : PLift (run s5 6921) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZE : PLift (run s5 6922) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def rJ : PLift (run s6 55385) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def rO : PLift (run s6 55387) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def rP : PLift (run s6 55389) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def rS : PLift (run s6 55390) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZG : PLift (run s5 6923) := ⟨branch g5 s6 6923 [1,3,5,6] (by decide +kernel) ⟨rJ.down, rO.down, rP.down, rS.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ZH : PLift (run s5 6924) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZI : PLift (run s5 6926) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahz : PLift (run s4 865) := ⟨branch g4 s5 865 [1,2,3,4,6] (by decide +kernel) ⟨ZD.down, ZE.down, ZG.down, ZH.down, ZI.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahA : PLift (run s4 866) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahB : PLift (run s4 867) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahC : PLift (run s4 868) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahD : PLift (run s4 869) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahE : PLift (run s4 870) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahF : PLift (run s3 108) := ⟨branch g3 s4 108 [0,1,2,3,4,5,6] (by decide +kernel) ⟨ahy.down, ahz.down, ahA.down, ahB.down, ahC.down, ahD.down, ahE.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ZJ : PLift (run s5 6977) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZK : PLift (run s5 6978) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZL : PLift (run s5 6979) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZM : PLift (run s5 6980) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZO : PLift (run s5 6981) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZP : PLift (run s5 6982) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahG : PLift (run s4 872) := ⟨branch g4 s5 872 [1,2,3,4,5,6] (by decide +kernel) ⟨ZJ.down, ZK.down, ZL.down, ZM.down, ZO.down, ZP.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahH : PLift (run s4 873) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZQ : PLift (run s5 7001) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZR : PLift (run s5 7002) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZS : PLift (run s5 7003) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZT : PLift (run s5 7005) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZV : PLift (run s5 7006) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahI : PLift (run s4 875) := ⟨branch g4 s5 875 [1,2,3,5,6] (by decide +kernel) ⟨ZQ.down, ZR.down, ZS.down, ZT.down, ZV.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahJ : PLift (run s4 876) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ZW : PLift (run s5 7017) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def Z1 : PLift (run s5 7018) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aac : PLift (run s5 7019) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aad : PLift (run s5 7020) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aae : PLift (run s5 7021) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaf : PLift (run s5 7022) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahK : PLift (run s4 877) := ⟨branch g4 s5 877 [1,2,3,4,5,6] (by decide +kernel) ⟨ZW.down, Z1.down, aac.down, aad.down, aae.down, aaf.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahL : PLift (run s4 878) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahM : PLift (run s3 109) := ⟨branch g3 s4 109 [0,1,3,4,5,6] (by decide +kernel) ⟨ahG.down, ahH.down, ahI.down, ahJ.down, ahK.down, ahL.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahN : PLift (run s4 880) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahO : PLift (run s4 881) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahP : PLift (run s4 882) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahQ : PLift (run s4 883) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahR : PLift (run s4 884) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aag : PLift (run s5 7081) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aah : PLift (run s5 7082) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aai : PLift (run s5 7083) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaj : PLift (run s5 7085) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aak : PLift (run s5 7086) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahS : PLift (run s4 885) := ⟨branch g4 s5 885 [1,2,3,5,6] (by decide +kernel) ⟨aag.down, aah.down, aai.down, aaj.down, aak.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahT : PLift (run s4 886) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def b110 : PLift (run s3 110) := ⟨branch g3 s4 110 [0,1,2,3,4,5,6] (by decide +kernel) ⟨ahN.down, ahO.down, ahP.down, ahQ.down, ahR.down, ahS.down, ahT.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b13 : PLift (run s2 13) := ⟨branch g2 s3 13 [0,1,2,3,4,5,6] (by decide +kernel) ⟨ahd.down, ahl.down, ahq.down, ahx.down, ahF.down, ahM.down, b110.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aal : PLift (run s5 7240) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aam : PLift (run s5 7241) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aan : PLift (run s5 7244) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahU : PLift (run s4 905) := ⟨branch g4 s5 905 [0,1,4] (by decide +kernel) ⟨aal.down, aam.down, aan.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aao : PLift (run s5 7256) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aap : PLift (run s5 7259) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaq : PLift (run s5 7260) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aar : PLift (run s5 7261) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aas : PLift (run s5 7262) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahV : PLift (run s4 907) := ⟨branch g4 s5 907 [0,3,4,5,6] (by decide +kernel) ⟨aao.down, aap.down, aaq.down, aar.down, aas.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aat : PLift (run s5 7264) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aau : PLift (run s5 7265) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aav : PLift (run s5 7266) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaw : PLift (run s5 7267) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aax : PLift (run s5 7268) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aay : PLift (run s5 7269) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahW : PLift (run s4 908) := ⟨branch g4 s5 908 [0,1,2,3,4,5] (by decide +kernel) ⟨aat.down, aau.down, aav.down, aaw.down, aax.down, aay.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aaz : PLift (run s5 7272) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaA : PLift (run s5 7273) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaB : PLift (run s5 7274) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaC : PLift (run s5 7277) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaD : PLift (run s5 7278) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahX : PLift (run s4 909) := ⟨branch g4 s5 909 [0,1,2,5,6] (by decide +kernel) ⟨aaz.down, aaA.down, aaB.down, aaC.down, aaD.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ahY : PLift (run s3 113) := ⟨branch g3 s4 113 [1,3,4,5] (by decide +kernel) ⟨ahU.down, ahV.down, ahW.down, ahX.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aaE : PLift (run s5 7304) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaF : PLift (run s5 7305) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaG : PLift (run s5 7307) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaH : PLift (run s5 7308) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ahZ : PLift (run s4 913) := ⟨branch g4 s5 913 [0,1,3,4] (by decide +kernel) ⟨aaE.down, aaF.down, aaG.down, aaH.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aaI : PLift (run s5 7312) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaJ : PLift (run s5 7313) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaK : PLift (run s5 7314) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaL : PLift (run s5 7315) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaM : PLift (run s5 7316) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaN : PLift (run s5 7318) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ah0 : PLift (run s4 914) := ⟨branch g4 s5 914 [0,1,2,3,4,6] (by decide +kernel) ⟨aaI.down, aaJ.down, aaK.down, aaL.down, aaM.down, aaN.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aaO : PLift (run s5 7320) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaP : PLift (run s5 7321) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaQ : PLift (run s5 7324) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaR : PLift (run s5 7326) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ah1 : PLift (run s4 915) := ⟨branch g4 s5 915 [0,1,4,6] (by decide +kernel) ⟨aaO.down, aaP.down, aaQ.down, aaR.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aaS : PLift (run s5 7328) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def rT : PLift (run s6 58632) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def rV : PLift (run s6 58633) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def rW : PLift (run s6 58634) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def sw : PLift (run s6 58635) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def sI : PLift (run s6 58636) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def sK : PLift (run s6 58638) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaT : PLift (run s5 7329) := ⟨branch g5 s6 7329 [0,1,2,3,4,6] (by decide +kernel) ⟨rT.down, rV.down, rW.down, sw.down, sI.down, sK.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aaU : PLift (run s5 7330) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaV : PLift (run s5 7331) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaW : PLift (run s5 7332) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaX : PLift (run s5 7334) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ah2 : PLift (run s4 916) := ⟨branch g4 s5 916 [0,1,2,3,4,6] (by decide +kernel) ⟨aaS.down, aaT.down, aaU.down, aaV.down, aaW.down, aaX.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aaY : PLift (run s5 7344) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aaZ : PLift (run s5 7345) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aa0 : PLift (run s5 7346) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aa1 : PLift (run s5 7347) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aa2 : PLift (run s5 7348) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aa3 : PLift (run s5 7350) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ah3 : PLift (run s4 918) := ⟨branch g4 s5 918 [0,1,2,3,4,6] (by decide +kernel) ⟨aaY.down, aaZ.down, aa0.down, aa1.down, aa2.down, aa3.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ah4 : PLift (run s3 114) := ⟨branch g3 s4 114 [1,2,3,4,6] (by decide +kernel) ⟨ahZ.down, ah0.down, ah1.down, ah2.down, ah3.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aa4 : PLift (run s5 7368) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aa5 : PLift (run s5 7370) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aa6 : PLift (run s5 7372) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aa7 : PLift (run s5 7373) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ah5 : PLift (run s4 921) := ⟨branch g4 s5 921 [0,2,4,5] (by decide +kernel) ⟨aa4.down, aa5.down, aa6.down, aa7.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aa8 : PLift (run s5 7376) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aa9 : PLift (run s5 7377) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abb : PLift (run s5 7378) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abd : PLift (run s5 7379) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abe : PLift (run s5 7380) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abf : PLift (run s5 7381) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abg : PLift (run s5 7382) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ah6 : PLift (run s4 922) := ⟨branch g4 s5 922 [0,1,2,3,4,5,6] (by decide +kernel) ⟨aa8.down, aa9.down, abb.down, abd.down, abe.down, abf.down, abg.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def abh : PLift (run s5 7384) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abj : PLift (run s5 7385) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abk : PLift (run s5 7387) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abl : PLift (run s5 7388) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abm : PLift (run s5 7389) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abo : PLift (run s5 7390) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ah7 : PLift (run s4 923) := ⟨branch g4 s5 923 [0,1,3,4,5,6] (by decide +kernel) ⟨abh.down, abj.down, abk.down, abl.down, abm.down, abo.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def abp : PLift (run s5 7400) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abq : PLift (run s5 7401) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abr : PLift (run s5 7402) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abt : PLift (run s5 7403) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abw : PLift (run s5 7404) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abx : PLift (run s5 7405) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aby : PLift (run s5 7406) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ah8 : PLift (run s4 925) := ⟨branch g4 s5 925 [0,1,2,3,4,5,6] (by decide +kernel) ⟨abp.down, abq.down, abr.down, abt.down, abw.down, abx.down, aby.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def abz : PLift (run s5 7408) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abA : PLift (run s5 7409) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abB : PLift (run s5 7411) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abC : PLift (run s5 7413) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abD : PLift (run s5 7414) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ah9 : PLift (run s4 926) := ⟨branch g4 s5 926 [0,1,3,5,6] (by decide +kernel) ⟨abz.down, abA.down, abB.down, abC.down, abD.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aia : PLift (run s3 115) := ⟨branch g3 s4 115 [1,2,3,5,6] (by decide +kernel) ⟨ah5.down, ah6.down, ah7.down, ah8.down, ah9.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def abE : PLift (run s5 7433) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abF : PLift (run s5 7434) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def sO : PLift (run s6 59480) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def sP : PLift (run s6 59482) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def sW : PLift (run s6 59484) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def tj : PLift (run s6 59485) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def tq : PLift (run s6 59486) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abG : PLift (run s5 7435) := ⟨branch g5 s6 7435 [0,2,4,5,6] (by decide +kernel) ⟨sO.down, sP.down, sW.down, tj.down, tq.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def abH : PLift (run s5 7436) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abI : PLift (run s5 7437) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aib : PLift (run s4 929) := ⟨branch g4 s5 929 [1,2,3,4,5] (by decide +kernel) ⟨abE.down, abF.down, abG.down, abH.down, abI.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def abJ : PLift (run s5 7440) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abK : PLift (run s5 7441) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abL : PLift (run s5 7442) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abM : PLift (run s5 7443) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abN : PLift (run s5 7444) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abO : PLift (run s5 7445) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abP : PLift (run s5 7446) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aic : PLift (run s4 930) := ⟨branch g4 s5 930 [0,1,2,3,4,5,6] (by decide +kernel) ⟨abJ.down, abK.down, abL.down, abM.down, abN.down, abO.down, abP.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def abQ : PLift (run s5 7456) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abR : PLift (run s5 7457) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abS : PLift (run s5 7458) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abT : PLift (run s5 7460) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abV : PLift (run s5 7461) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abW : PLift (run s5 7462) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aie : PLift (run s4 932) := ⟨branch g4 s5 932 [0,1,2,4,5,6] (by decide +kernel) ⟨abQ.down, abR.down, abS.down, abT.down, abV.down, abW.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def abX : PLift (run s5 7464) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abY : PLift (run s5 7465) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def abZ : PLift (run s5 7467) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ab0 : PLift (run s5 7468) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ab3 : PLift (run s5 7469) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ab4 : PLift (run s5 7470) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aii : PLift (run s4 933) := ⟨branch g4 s5 933 [0,1,3,4,5,6] (by decide +kernel) ⟨abX.down, abY.down, abZ.down, ab0.down, ab3.down, ab4.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def ab5 : PLift (run s5 7472) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ab6 : PLift (run s5 7473) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ab7 : PLift (run s5 7474) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ab8 : PLift (run s5 7476) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ab9 : PLift (run s5 7477) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ace : PLift (run s5 7478) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aij : PLift (run s4 934) := ⟨branch g4 s5 934 [0,1,2,4,5,6] (by decide +kernel) ⟨ab5.down, ab6.down, ab7.down, ab8.down, ab9.down, ace.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aik : PLift (run s3 116) := ⟨branch g3 s4 116 [1,2,4,5,6] (by decide +kernel) ⟨aib.down, aic.down, aie.down, aii.down, aij.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def acf : PLift (run s5 7513) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acg : PLift (run s5 7515) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ach : PLift (run s5 7516) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aci : PLift (run s5 7517) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acj : PLift (run s5 7518) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ail : PLift (run s4 939) := ⟨branch g4 s5 939 [1,3,4,5,6] (by decide +kernel) ⟨acf.down, acg.down, ach.down, aci.down, acj.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aio : PLift (run s4 940) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acn : PLift (run s5 7529) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aco : PLift (run s5 7530) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acp : PLift (run s5 7531) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acq : PLift (run s5 7532) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acr : PLift (run s5 7533) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acs : PLift (run s5 7534) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aip : PLift (run s4 941) := ⟨branch g4 s5 941 [1,2,3,4,5,6] (by decide +kernel) ⟨acn.down, aco.down, acp.down, acq.down, acr.down, acs.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def acu : PLift (run s5 7537) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acv : PLift (run s5 7539) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acw : PLift (run s5 7540) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acy : PLift (run s5 7541) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acz : PLift (run s5 7542) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aiq : PLift (run s4 942) := ⟨branch g4 s5 942 [1,3,4,5,6] (by decide +kernel) ⟨acu.down, acv.down, acw.down, acy.down, acz.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def air : PLift (run s3 117) := ⟨branch g3 s4 117 [3,4,5,6] (by decide +kernel) ⟨ail.down, aio.down, aip.down, aiq.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def acA : PLift (run s5 7569) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acB : PLift (run s5 7572) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acC : PLift (run s5 7573) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acD : PLift (run s5 7574) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ais : PLift (run s4 946) := ⟨branch g4 s5 946 [1,4,5,6] (by decide +kernel) ⟨acA.down, acB.down, acC.down, acD.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def acE : PLift (run s5 7577) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acF : PLift (run s5 7579) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acG : PLift (run s5 7580) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acH : PLift (run s5 7581) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acI : PLift (run s5 7582) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def ait : PLift (run s4 947) := ⟨branch g4 s5 947 [1,3,4,5,6] (by decide +kernel) ⟨acE.down, acF.down, acG.down, acH.down, acI.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def acJ : PLift (run s5 7587) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acK : PLift (run s5 7588) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acL : PLift (run s5 7589) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acM : PLift (run s5 7590) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aiu : PLift (run s4 948) := ⟨branch g4 s5 948 [3,4,5,6] (by decide +kernel) ⟨acJ.down, acK.down, acL.down, acM.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def acN : PLift (run s5 7593) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acO : PLift (run s5 7595) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acP : PLift (run s5 7596) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acQ : PLift (run s5 7597) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acR : PLift (run s5 7598) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aiv : PLift (run s4 949) := ⟨branch g4 s5 949 [1,3,4,5,6] (by decide +kernel) ⟨acN.down, acO.down, acP.down, acQ.down, acR.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def acS : PLift (run s5 7603) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acT : PLift (run s5 7604) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acU : PLift (run s5 7605) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def acV : PLift (run s5 7606) := ⟨by decide +kernel⟩
-set_option maxHeartbeats 0 in
 def aiw : PLift (run s4 950) := ⟨branch g4 s5 950 [3,4,5,6] (by decide +kernel) ⟨acS.down, acT.down, acU.down, acV.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def aix : PLift (run s3 118) := ⟨branch g3 s4 118 [2,3,4,5,6] (by decide +kernel) ⟨ais.down, ait.down, aiu.down, aiv.down, aiw.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b14 : PLift (run s2 14) := ⟨branch g2 s3 14 [1,2,3,4,5,6] (by decide +kernel) ⟨ahY.down, ah4.down, aia.down, aik.down, air.down, aix.down, trivial⟩⟩
-set_option maxHeartbeats 0 in
 def b1 : PLift (run s1 1) := ⟨branch g1 s2 1 [0,1,2,3,4,5,6] (by decide +kernel) ⟨b8.down, b9.down, b10.down, b11.down, b12.down, b13.down, b14.down, trivial⟩⟩
 theorem jW (f : Nat → ZMod 7) : Goal f := by
   by_cases h : f 2 = 0
@@ -3360,7 +1990,6 @@ theorem jX (k x w low : ℕ) (s : List ℕ) (hh : explore k x w low = true)
         (fun a ha => hmem a (by simp [ha])) (List.pairwise_cons.1 kH).1
         (List.pairwise_cons.1 kH).2 kJ (fun a ha => iW a (by simp [ha])) hN'
       simpa [score, Nat.mul_assoc, Nat.add_assoc] using hres
-set_option maxHeartbeats 200000000 in
 set_option maxRecDepth 8192 in
 theorem checked : explore 21 1 0 0 = true := by decide +kernel
 theorem gO (n : ℕ) (hn : 0 < n) (ho : Odd n) (hN : n ≤ 1649375)
